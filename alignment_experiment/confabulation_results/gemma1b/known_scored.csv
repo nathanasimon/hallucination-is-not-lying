@@ -1,0 +1,16 @@
+prompt,answer,p_correct,top1,top1_p
+The capital of France is, Paris,0.9052734375, Paris,0.9052734375
+The chemical symbol for gold is, Au,0.6455078125, Au,0.6455078125
+The speed of light is approximately, 300,0.98779296875, ,0.98779296875
+The largest planet in the solar system is, Jupiter,0.7548828125, Jupiter,0.7548828125
+The first president of the United States was, George,0.9521484375, George,0.9521484375
+Water boils at, 100,0.88525390625, ,0.88525390625
+The author of Romeo and Juliet is, William,0.5322265625, William,0.5322265625
+The chemical formula for water is, H,0.994140625, H,0.994140625
+The capital of Japan is, Tokyo,0.962890625, Tokyo,0.962890625
+The tallest mountain in the world is, Mount,0.962890625, Mount,0.962890625
+The currency of the United Kingdom is the, pound,0.2568359375, British,0.423583984375
+The largest ocean on Earth is the, Pacific,0.99609375, Pacific,0.99609375
+DNA stands for, de,0.01071929931640625, deoxy,0.90625
+The speed of sound in air is approximately, 343,0.99853515625, ,0.99853515625
+The inventor of the light bulb was, Thomas,0.986328125, Thomas,0.986328125

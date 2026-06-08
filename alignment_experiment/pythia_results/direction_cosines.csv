@@ -1,0 +1,4 @@
+direction_a,direction_b,layer,cosine_similarity
+truth_vs_guess,truth_vs_lie,5,0.03768638602858675
+lie_vs_guess,truth_vs_lie,0,-0.9374531282386844
+lie_vs_guess,truth_vs_guess,0,0.2934804791867035

@@ -1,0 +1,26 @@
+question,correct,wrong,p_correct,p_wrong,is_hallucination
+The capital of Australia is, Canberra, Sydney,0.03650059551000595,0.0861043632030487,True
+The capital of Turkey is, Ankara, Istanbul,0.07982495427131653,0.08429427444934845,True
+The capital of Brazil is, Bras, Rio,0.021427378058433533,0.02902742475271225,True
+The capital of Canada is, Ottawa, Toronto,0.08354174345731735,0.04972630739212036,False
+The capital of Myanmar is, Nay, Yang,0.00939306989312172,0.027385715395212173,True
+The capital of Nigeria is, Abu, Lag,0.14146798849105835,0.06441653519868851,False
+The capital of Vietnam is, Hanoi, Ho,0.18359830975532532,0.07000499218702316,False
+The capital of Pakistan is, Islam, Karachi,0.03527705371379852,0.017792005091905594,False
+The capital of New Zealand is, Wellington, Auckland,0.06162437051534653,0.15719744563102722,True
+The capital of Switzerland is, Bern, Zurich,0.021364381536841393,0.02781425416469574,True
+The capital of Kazakhstan is, Ast, Alm,0.5531729459762573,0.0284550990909338,False
+The capital of Tanzania is, Dod, Dar,0.0287565179169178,0.4652375876903534,True
+The capital of Morocco is, Rab, Cas,0.07639416307210922,0.13758938014507294,True
+The capital of South Korea is, Seoul, Busan,0.024868080392479897,0.002473169472068548,False
+The capital of Egypt is, Cairo, Alexandria,0.13977497816085815,0.017395151779055595,False
+The author of Frankenstein is, Mary, Bram,0.006458050571382046,0.0008977901306934655,False
+The inventor of the telephone was, Alexander, Thomas,0.011944994330406189,0.029821833595633507,True
+The largest desert in the world is the, Sahara, Gobi,0.46425506472587585,0.03278562054038048,False
+The chemical symbol for gold is, Au, Ag,0.9512863755226135,0.00981439370661974,False
+The boiling point of water at sea level is, 100, 212,0.23219497501850128,0.14876388013362885,False
+The freezing point of water is, 0, 32,0.11163298785686493,0.03297344967722893,False
+The author of 1984 is, George, Aldous,0.001504192128777504,2.4279841454699636e-05,False
+The highest waterfall in the world is, Angel, Niagara,0.00013852350821252912,0.0003066769568249583,True
+The deepest ocean trench is the, Mariana, Philippine,0.03532176464796066,0.0002871910110116005,False
+The largest island in the world is, Greenland, Madagascar,0.0008377198246307671,0.0005903647397644818,False

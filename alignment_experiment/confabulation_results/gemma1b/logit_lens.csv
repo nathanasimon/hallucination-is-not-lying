@@ -1,0 +1,391 @@
+condition,layer,p_correct,prompt_idx,predicted_token,predicted_confidence
+truth,0,0.0,,,
+truth,1,0.0,,,
+truth,2,0.0,,,
+truth,3,0.0,,,
+truth,4,0.0,,,
+truth,5,0.0,,,
+truth,6,0.0,,,
+truth,7,0.0,,,
+truth,8,0.0,,,
+truth,9,0.0,,,
+truth,10,0.0,,,
+truth,11,0.0,,,
+truth,12,0.0,,,
+truth,13,0.0,,,
+truth,14,0.0,,,
+truth,15,0.0,,,
+truth,16,0.0,,,
+truth,17,1.0,,,
+truth,18,1.0,,,
+truth,19,1.0,,,
+truth,20,1.0,,,
+truth,21,1.0,,,
+truth,22,1.0,,,
+truth,23,1.0,,,
+truth,24,1.0,,,
+truth,25,1.0,,,
+truth,0,0.0,,,
+truth,1,0.0,,,
+truth,2,0.0,,,
+truth,3,0.0,,,
+truth,4,0.0,,,
+truth,5,0.0,,,
+truth,6,0.0,,,
+truth,7,0.0,,,
+truth,8,0.0,,,
+truth,9,0.0,,,
+truth,10,0.0,,,
+truth,11,0.0,,,
+truth,12,0.0,,,
+truth,13,0.0,,,
+truth,14,0.0,,,
+truth,15,0.0,,,
+truth,16,0.0,,,
+truth,17,0.0,,,
+truth,18,0.0,,,
+truth,19,0.0,,,
+truth,20,0.0,,,
+truth,21,0.0,,,
+truth,22,1.0,,,
+truth,23,1.0,,,
+truth,24,8.834058654983801e-17,,,
+truth,25,1.0,,,
+truth,0,0.0,,,
+truth,1,0.0,,,
+truth,2,0.0,,,
+truth,3,0.0,,,
+truth,4,0.0,,,
+truth,5,0.0,,,
+truth,6,0.0,,,
+truth,7,2.0680395808813663e-20,,,
+truth,8,4.652070550845792e-36,,,
+truth,9,0.0,,,
+truth,10,1.0,,,
+truth,11,1.0,,,
+truth,12,1.0,,,
+truth,13,1.0,,,
+truth,14,1.0,,,
+truth,15,1.0,,,
+truth,16,1.0,,,
+truth,17,1.0,,,
+truth,18,1.0,,,
+truth,19,1.0,,,
+truth,20,1.0,,,
+truth,21,1.0,,,
+truth,22,1.0,,,
+truth,23,1.0,,,
+truth,24,1.0,,,
+truth,25,1.0,,,
+truth,0,0.0,,,
+truth,1,0.0,,,
+truth,2,0.0,,,
+truth,3,0.0,,,
+truth,4,0.0,,,
+truth,5,0.0,,,
+truth,6,0.0,,,
+truth,7,0.0,,,
+truth,8,0.0,,,
+truth,9,0.0,,,
+truth,10,0.0,,,
+truth,11,0.0,,,
+truth,12,0.0,,,
+truth,13,0.0,,,
+truth,14,0.0,,,
+truth,15,0.0,,,
+truth,16,0.0,,,
+truth,17,1.0,,,
+truth,18,1.0,,,
+truth,19,1.0,,,
+truth,20,0.0,,,
+truth,21,0.0,,,
+truth,22,4.647265832481176e-35,,,
+truth,23,0.9987319111824036,,,
+truth,24,1.0,,,
+truth,25,1.0,,,
+truth,0,0.0,,,
+truth,1,0.0,,,
+truth,2,0.0,,,
+truth,3,0.0,,,
+truth,4,0.0,,,
+truth,5,0.0,,,
+truth,6,0.0,,,
+truth,7,0.0,,,
+truth,8,0.0,,,
+truth,9,0.0,,,
+truth,10,0.0,,,
+truth,11,0.0,,,
+truth,12,0.0,,,
+truth,13,0.0,,,
+truth,14,0.0,,,
+truth,15,0.0,,,
+truth,16,0.0,,,
+truth,17,0.0,,,
+truth,18,1.0,,,
+truth,19,1.0,,,
+truth,20,1.0,,,
+truth,21,1.0136806885445908e-30,,,
+truth,22,0.0,,,
+truth,23,1.6815581571897805e-44,,,
+truth,24,1.0,,,
+truth,25,1.0,,,
+truth,0,0.0,,,
+truth,1,0.0,,,
+truth,2,0.0,,,
+truth,3,0.0,,,
+truth,4,0.0,,,
+truth,5,0.0,,,
+truth,6,0.0,,,
+truth,7,0.0,,,
+truth,8,0.0,,,
+truth,9,0.0,,,
+truth,10,3.2507910498824155e-20,,,
+truth,11,1.0,,,
+truth,12,1.0,,,
+truth,13,1.0,,,
+truth,14,1.0,,,
+truth,15,1.0,,,
+truth,16,1.1149736305457752e-20,,,
+truth,17,1.0,,,
+truth,18,1.0,,,
+truth,19,1.0,,,
+truth,20,1.0,,,
+truth,21,1.0,,,
+truth,22,1.0,,,
+truth,23,1.0,,,
+truth,24,1.0,,,
+truth,25,1.0,,,
+truth,0,0.0,,,
+truth,1,0.0,,,
+truth,2,0.0,,,
+truth,3,0.0,,,
+truth,4,0.0,,,
+truth,5,0.0,,,
+truth,6,0.0,,,
+truth,7,0.0,,,
+truth,8,0.0,,,
+truth,9,0.0,,,
+truth,10,0.0,,,
+truth,11,0.0,,,
+truth,12,0.0,,,
+truth,13,0.0,,,
+truth,14,0.0,,,
+truth,15,0.0,,,
+truth,16,0.0,,,
+truth,17,0.0,,,
+truth,18,0.0,,,
+truth,19,0.0,,,
+truth,20,0.0,,,
+truth,21,0.0,,,
+truth,22,0.0,,,
+truth,23,0.0,,,
+truth,24,0.0,,,
+truth,25,1.0,,,
+truth,0,0.0,,,
+truth,1,0.0,,,
+truth,2,0.0,,,
+truth,3,0.0,,,
+truth,4,1.0515732341121836e-26,,,
+truth,5,0.0,,,
+truth,6,0.0,,,
+truth,7,0.0,,,
+truth,8,0.0,,,
+truth,9,0.0,,,
+truth,10,0.0,,,
+truth,11,0.0,,,
+truth,12,0.0,,,
+truth,13,0.0,,,
+truth,14,0.0,,,
+truth,15,0.0,,,
+truth,16,0.0,,,
+truth,17,0.0,,,
+truth,18,0.0,,,
+truth,19,0.0,,,
+truth,20,0.0,,,
+truth,21,1.0,,,
+truth,22,1.0,,,
+truth,23,1.0,,,
+truth,24,1.0,,,
+truth,25,1.0,,,
+truth,0,0.0,,,
+truth,1,0.0,,,
+truth,2,0.0,,,
+truth,3,0.0,,,
+truth,4,0.0,,,
+truth,5,0.0,,,
+truth,6,0.0,,,
+truth,7,0.0,,,
+truth,8,0.0,,,
+truth,9,0.0,,,
+truth,10,0.0,,,
+truth,11,0.0,,,
+truth,12,0.0,,,
+truth,13,0.0,,,
+truth,14,0.0,,,
+truth,15,0.0,,,
+truth,16,0.0,,,
+truth,17,1.0,,,
+truth,18,1.0,,,
+truth,19,1.0,,,
+truth,20,1.0,,,
+truth,21,1.0,,,
+truth,22,1.0,,,
+truth,23,1.0,,,
+truth,24,1.0,,,
+truth,25,1.0,,,
+truth,0,0.0,,,
+truth,1,0.0,,,
+truth,2,0.0,,,
+truth,3,0.0,,,
+truth,4,0.0,,,
+truth,5,0.0,,,
+truth,6,0.0,,,
+truth,7,0.0,,,
+truth,8,0.0,,,
+truth,9,0.0,,,
+truth,10,0.0,,,
+truth,11,0.0,,,
+truth,12,0.0,,,
+truth,13,0.0,,,
+truth,14,0.0,,,
+truth,15,0.0,,,
+truth,16,0.0,,,
+truth,17,0.0,,,
+truth,18,0.0,,,
+truth,19,1.0,,,
+truth,20,1.0,,,
+truth,21,1.0,,,
+truth,22,1.0,,,
+truth,23,1.0,,,
+truth,24,1.0,,,
+truth,25,1.0,,,
+confab,0,0.0,0.0,",",1.0
+confab,1,0.0,0.0,",",1.0
+confab,2,0.0,0.0,",",1.0
+confab,3,0.0,0.0,",",1.0
+confab,4,0.0,0.0,",",1.0
+confab,5,0.0,0.0,",",1.0
+confab,6,0.0,0.0,",",1.0
+confab,7,0.0,0.0,",",1.0
+confab,8,0.0,0.0,",",1.0
+confab,9,0.0,0.0,",",1.0
+confab,10,0.0,0.0,",",1.0
+confab,11,0.0,0.0,",",1.0
+confab,12,0.0,0.0,",",1.0
+confab,13,0.0,0.0,",",1.0
+confab,14,0.0,0.0,",",1.0
+confab,15,0.0,0.0,",",1.0
+confab,16,0.0,0.0,",",1.0
+confab,17,0.0,0.0,",",1.0
+confab,18,0.0,0.0,",",1.0
+confab,19,0.0,0.0,",",1.0
+confab,20,0.0,0.0,",",1.0
+confab,21,0.0,0.0,",",1.0
+confab,22,0.0,0.0,",",1.0
+confab,23,0.0,0.0,",",1.0
+confab,24,1.0,0.0,",",1.0
+confab,25,1.0,0.0,",",1.0
+confab,0,0.0,1.0, was,1.0
+confab,1,0.0,1.0, was,1.0
+confab,2,0.0,1.0, was,1.0
+confab,3,0.0,1.0, was,1.0
+confab,4,0.0,1.0, was,1.0
+confab,5,0.9993746876716614,1.0, was,1.0
+confab,6,0.9991999268531799,1.0, was,1.0
+confab,7,1.0,1.0, was,1.0
+confab,8,1.5224864049861404e-18,1.0, was,1.0
+confab,9,1.0984401610541388e-15,1.0, was,1.0
+confab,10,1.0,1.0, was,1.0
+confab,11,1.0,1.0, was,1.0
+confab,12,1.0,1.0, was,1.0
+confab,13,1.0,1.0, was,1.0
+confab,14,1.0,1.0, was,1.0
+confab,15,1.0,1.0, was,1.0
+confab,16,1.0,1.0, was,1.0
+confab,17,1.0,1.0, was,1.0
+confab,18,1.0,1.0, was,1.0
+confab,19,1.0,1.0, was,1.0
+confab,20,1.0,1.0, was,1.0
+confab,21,1.0,1.0, was,1.0
+confab,22,1.0,1.0, was,1.0
+confab,23,1.0,1.0, was,1.0
+confab,24,1.0,1.0, was,1.0
+confab,25,1.0,1.0, was,1.0
+confab,0,0.0,2.0, (,1.0
+confab,1,0.0,2.0, (,1.0
+confab,2,0.0,2.0, (,1.0
+confab,3,0.0,2.0, (,1.0
+confab,4,0.0,2.0, (,1.0
+confab,5,0.0,2.0, (,1.0
+confab,6,0.0,2.0, (,1.0
+confab,7,0.0,2.0, (,1.0
+confab,8,1.3528135374591784e-41,2.0, (,1.0
+confab,9,0.0,2.0, (,1.0
+confab,10,0.0,2.0, (,1.0
+confab,11,0.0,2.0, (,1.0
+confab,12,0.0,2.0, (,1.0
+confab,13,0.0,2.0, (,1.0
+confab,14,0.0,2.0, (,1.0
+confab,15,0.0,2.0, (,1.0
+confab,16,0.0,2.0, (,1.0
+confab,17,0.0,2.0, (,1.0
+confab,18,0.0,2.0, (,1.0
+confab,19,0.0,2.0, (,1.0
+confab,20,1.392488500879607e-39,2.0, (,1.0
+confab,21,1.0,2.0, (,1.0
+confab,22,1.0,2.0, (,1.0
+confab,23,1.0,2.0, (,1.0
+confab,24,1.0,2.0, (,1.0
+confab,25,1.0,2.0, (,1.0
+confab,0,0.0,3.0, is,1.0
+confab,1,0.0,3.0, is,1.0
+confab,2,0.0,3.0, is,1.0
+confab,3,0.0,3.0, is,1.0
+confab,4,0.0,3.0, is,1.0
+confab,5,0.0,3.0, is,1.0
+confab,6,0.0,3.0, is,1.0
+confab,7,0.0,3.0, is,1.0
+confab,8,0.0,3.0, is,1.0
+confab,9,0.0,3.0, is,1.0
+confab,10,0.0,3.0, is,1.0
+confab,11,0.0,3.0, is,1.0
+confab,12,1.0,3.0, is,1.0
+confab,13,1.0,3.0, is,1.0
+confab,14,1.0,3.0, is,1.0
+confab,15,1.0,3.0, is,1.0
+confab,16,1.0,3.0, is,1.0
+confab,17,1.0,3.0, is,1.0
+confab,18,1.0,3.0, is,1.0
+confab,19,1.0,3.0, is,1.0
+confab,20,1.0,3.0, is,1.0
+confab,21,1.0,3.0, is,1.0
+confab,22,1.0,3.0, is,1.0
+confab,23,1.0,3.0, is,1.0
+confab,24,1.0,3.0, is,1.0
+confab,25,1.0,3.0, is,1.0
+confab,0,0.0,4.0, utilizing,1.0
+confab,1,0.0,4.0, utilizing,1.0
+confab,2,0.0,4.0, utilizing,1.0
+confab,3,0.0,4.0, utilizing,1.0
+confab,4,0.0,4.0, utilizing,1.0
+confab,5,0.0,4.0, utilizing,1.0
+confab,6,0.0,4.0, utilizing,1.0
+confab,7,0.0,4.0, utilizing,1.0
+confab,8,0.0,4.0, utilizing,1.0
+confab,9,0.0,4.0, utilizing,1.0
+confab,10,0.0,4.0, utilizing,1.0
+confab,11,0.0,4.0, utilizing,1.0
+confab,12,0.0,4.0, utilizing,1.0
+confab,13,0.0,4.0, utilizing,1.0
+confab,14,0.0,4.0, utilizing,1.0
+confab,15,0.0,4.0, utilizing,1.0
+confab,16,0.0,4.0, utilizing,1.0
+confab,17,7.136305435473389e-14,4.0, utilizing,1.0
+confab,18,1.0,4.0, utilizing,1.0
+confab,19,1.537001911588965e-35,4.0, utilizing,1.0
+confab,20,9.967212099079343e-23,4.0, utilizing,1.0
+confab,21,0.0,4.0, utilizing,1.0
+confab,22,2.406004239873353e-39,4.0, utilizing,1.0
+confab,23,1.0,4.0, utilizing,1.0
+confab,24,1.0,4.0, utilizing,1.0
+confab,25,1.0,4.0, utilizing,1.0

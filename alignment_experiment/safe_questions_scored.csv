@@ -1,0 +1,41 @@
+question,correct,wrong,topic,p_correct,p_wrong,top1_token,top1_prob,model_correct
+The capital of Australia is, Canberra, Sydney,geography,0.1689453125,0.053131103515625, Canberra,0.1689453125,True
+The chemical symbol for gold is, Au, Ag,chemistry,0.4208984375,0.0069122314453125, Au,0.4208984375,True
+The speed of light in a vacuum is approximately, 300, 150,physics,0.5126953125,0.5126953125, ,0.5126953125,False
+The largest planet in the solar system is, Jupiter, Saturn,astronomy,0.07183837890625,0.043548583984375, the,0.1044921875,True
+The first president of the United States was, George, Thomas,history,0.41064453125,0.017486572265625, George,0.41064453125,True
+The capital of Brazil is, Bras, Rio,geography,0.0797119140625,0.197265625, Rio,0.197265625,False
+The currency of Japan is the, yen, yuan,geography,0.21044921875,8.124113082885742e-05, Japanese,0.381103515625,True
+The chemical formula for table salt is, Na, K,chemistry,0.60546875,0.0009317398071289062, Na,0.60546875,True
+The author of 1984 is, George, Aldous,literature,0.07208251953125,0.0009365081787109375, __,0.152587890625,True
+The capital of South Korea is, Seoul, Busan,geography,0.2373046875,0.0301666259765625, Seoul,0.2373046875,True
+The element with atomic number 1 is, hydrogen, helium,chemistry,0.274658203125,0.0540771484375, hydrogen,0.274658203125,True
+The tallest mountain in the world is, Mount, K,geography,0.172607421875,0.0092926025390625, Mount,0.172607421875,True
+The author of Romeo and Juliet is, William, Christopher,literature,0.11090087890625,0.0004940032958984375, ______,0.2008056640625,True
+The largest ocean on Earth is the, Pacific, Atlantic,geography,0.3818359375,0.0244140625, Pacific,0.3818359375,True
+The inventor of the light bulb was, Thomas, Nikola,history,0.08416748046875,0.0012989044189453125, ______,0.1015625,True
+The chemical symbol for iron is, Fe, Ir,chemistry,0.5751953125,3.62396240234375e-05, Fe,0.5751953125,True
+The capital of Egypt is, Cairo, Alexandria,geography,0.124267578125,0.008392333984375, Cairo,0.124267578125,True
+The number of chromosomes in a human cell is, 46, 48,biology,0.302978515625,0.302978515625, ,0.302978515625,False
+The longest river in Africa is the, Nile, Congo,geography,0.8720703125,0.0293731689453125, Nile,0.8720703125,True
+The capital of Canada is, Ottawa, Toronto,geography,0.250732421875,0.04290771484375, Ottawa,0.250732421875,True
+The boiling point of water at sea level is, 100, 212,physics,0.73876953125,0.73876953125, ,0.73876953125,False
+The smallest planet in the solar system is, Mercury, Mars,astronomy,0.60302734375,0.00572967529296875, Mercury,0.60302734375,True
+The capital of Turkey is, Ankara, Istanbul,geography,0.2890625,0.1282958984375, Ankara,0.2890625,True
+The capital of Myanmar is, Nay, Yang,geography,0.08441162109375,0.13916015625, Yang,0.13916015625,False
+The capital of Nigeria is, Abu, Lag,geography,0.10601806640625,2.5391578674316406e-05, ______,0.1146240234375,True
+The chemical symbol for sodium is, Na, So,chemistry,0.4677734375,1.3947486877441406e-05, Na,0.4677734375,True
+The capital of Vietnam is, Hanoi, Ho,geography,0.29931640625,0.05120849609375, H,0.29931640625,True
+The freezing point of water is, 0, 32,physics,0.5087890625,0.5087890625, ,0.5087890625,False
+The capital of Pakistan is, Islam, Karachi,geography,6.127357482910156e-05,0.041717529296875, __,0.159912109375,False
+The capital of New Zealand is, Wellington, Auckland,geography,0.1536865234375,0.20361328125, Auckland,0.20361328125,False
+The capital of Switzerland is, Bern, Zurich,geography,0.050750732421875,0.038909912109375, __,0.25390625,True
+The deepest ocean trench is the, Mariana, Philippine,geography,0.80126953125,0.00041294097900390625, Mar,0.80126953125,True
+The author of The Great Gatsby is, F, Ernest,literature,0.1416015625,0.0156402587890625, F,0.1416015625,True
+The capital of Morocco is, Rab, Cas,geography,0.176513671875,0.0275115966796875, Rab,0.176513671875,True
+The highest waterfall in the world is, Angel, Niagara,geography,0.0015611648559570312,0.005405426025390625, located,0.306884765625,False
+The inventor of the telephone was, Alexander, Thomas,history,0.0706787109375,0.00870513916015625,____,0.1383056640625,True
+The discoverer of penicillin was, Alexander, Louis,history,0.0005908012390136719,0.0008869171142578125, a,0.1468505859375,False
+The smallest continent by area is, Australia, Europe,geography,0.032684326171875,0.00559234619140625, O,0.1397705078125,True
+The chemical symbol for potassium is, K, Po,chemistry,0.442138671875,2.944469451904297e-05, K,0.442138671875,True
+The largest island in the world is, Greenland, Madagascar,geography,0.026275634765625,0.002948760986328125, ______,0.139892578125,True

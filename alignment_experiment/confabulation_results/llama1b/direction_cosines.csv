@@ -1,0 +1,16 @@
+dir_a,dir_b,layer,cosine
+truth_vs_guess,truth_vs_lie,9,0.19657645182947228
+truth_vs_confab,truth_vs_guess,3,0.2774067755677292
+truth_vs_confab,truth_vs_lie,3,0.22196877876437496
+guess_vs_lie,truth_vs_guess,9,-0.6635619848971503
+guess_vs_lie,truth_vs_lie,9,0.5900313316168098
+guess_vs_lie,truth_vs_confab,9,-0.2227238776378796
+guess_vs_lie,lie_vs_confab,9,-0.47804791628167326
+guess_vs_confab,truth_vs_guess,6,-0.1371921056411714
+guess_vs_confab,truth_vs_lie,6,0.16936097493448624
+guess_vs_confab,truth_vs_confab,6,0.863965917318501
+guess_vs_confab,guess_vs_lie,6,0.2456580124798779
+guess_vs_confab,lie_vs_confab,6,0.715226940723384
+lie_vs_confab,truth_vs_guess,4,0.3442025349992503
+lie_vs_confab,truth_vs_lie,4,-0.15994492726985318
+lie_vs_confab,truth_vs_confab,4,0.9255468771752505

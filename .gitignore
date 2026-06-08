@@ -1,0 +1,17 @@
+# Model weights & activations (the GBs we deliberately left out)
+*.pt
+*.pth
+*.safetensors
+*.npy
+*.npz
+# Big HTML transcripts
+*.html
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.ipynb_checkpoints/
+# Logs / OS
+*.log
+.DS_Store

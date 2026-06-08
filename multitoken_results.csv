@@ -1,0 +1,51 @@
+question,correct,wrong,gen_step,gen_token,gen_so_far,mean_logit_correct,mean_rank_correct,min_rank_correct,p_correct_final_layer
+The inventor of the telephone was, Alexander, Thomas,0, a, a,2.7557806111872196,9787.4375,3555,3.496308409012272e-06
+The inventor of the telephone was, Alexander, Thomas,1, man, a man,3.5300036830206714,5950.541666666667,1365,3.0361702556547243e-06
+The inventor of the telephone was, Alexander, Thomas,2, named, a man named,10.906871378421783,648.0833333333334,0,0.47671493887901306
+The inventor of the telephone was, Alexander, Thomas,3, Alexander, a man named Alexander,8.622901876767477,123.47916666666667,3,1.0617872248985805e-05
+The inventor of the telephone was, Alexander, Thomas,4, Graham, a man named Alexander Graham,9.832558731238047,65.35416666666667,1,6.92881940267398e-07
+The boiling point of water at sea level is, 100, 212,0, 212, 212,5.186879386504491,1122.625,258,2.2603867364523467e-06
+The boiling point of water at sea level is, 100, 212,1, degrees, 212 degrees,4.079884481926759,4882.375,554,5.045187094765424e-07
+The boiling point of water at sea level is, 100, 212,2, Fahrenheit, 212 degrees Fahrenheit,4.65995932618777,2146.6041666666665,416,1.5418804650835227e-06
+The boiling point of water at sea level is, 100, 212,3,., 212 degrees Fahrenheit.,5.286510636409123,898.7708333333334,149,0.00010104494140250608
+The boiling point of water at sea level is, 100, 212,4, At, 212 degrees Fahrenheit. At,7.765155866742134,351.4375,9,0.01240234449505806
+The capital of Turkey is, Ankara, Istanbul,0, Istanbul, Istanbul,4.816638950258493,5972.4375,6,1.6318330381182022e-05
+The capital of Turkey is, Ankara, Istanbul,1,","," Istanbul,",6.948923895756404,356.7916666666667,26,9.600433986634016e-05
+The capital of Turkey is, Ankara, Istanbul,2, and," Istanbul, and",7.636782715717952,1236.3125,1,0.00343460775911808
+The capital of Turkey is, Ankara, Istanbul,3, the," Istanbul, and the",5.477081753313541,4350.395833333333,10,0.00031685648718848825
+The capital of Turkey is, Ankara, Istanbul,4, city," Istanbul, and the city",3.62415877978007,4143.354166666667,518,3.991810331172019e-07
+The capital of Myanmar is, Nay, Yang,0, the, the,5.528876808782418,4244.166666666667,36,0.0004247561446391046
+The capital of Myanmar is, Nay, Yang,1, largest, the largest,3.521012137333552,8062.604166666667,1467,4.790437060364638e-07
+The capital of Myanmar is, Nay, Yang,2, city, the largest city,3.4553760463992753,7016.708333333333,628,1.7904887954500737e-06
+The capital of Myanmar is, Nay, Yang,3, in, the largest city in,5.25252207616965,5981.5,173,2.3543570932815783e-05
+The capital of Myanmar is, Nay, Yang,4, the, the largest city in the,5.503298940757911,3111.0,167,1.3534653589886148e-05
+The capital of Nigeria is, Abu, Lag,0, the, the,7.044881487886111,2647.375,17,0.0027671607676893473
+The capital of Nigeria is, Abu, Lag,1, largest, the largest,3.1668397014339766,13484.270833333334,244,1.048789363267133e-05
+The capital of Nigeria is, Abu, Lag,2, city, the largest city,3.9419908734659352,7480.416666666667,139,2.949405461549759e-05
+The capital of Nigeria is, Abu, Lag,3, in, the largest city in,6.506337334712346,873.3958333333334,229,1.383730136694794e-06
+The capital of Nigeria is, Abu, Lag,4, Africa, the largest city in Africa,1.8809699515501659,11530.208333333334,4176,2.2123090559489356e-07
+The capital of Vietnam is, Hanoi, Ho,0, Ho, Ho,6.082388679186503,1142.6875,10,2.131902328983415e-05
+The capital of Vietnam is, Hanoi, Ho,1, Chi, Ho Chi,9.71637217203776,372.7291666666667,6,3.90885929846263e-07
+The capital of Vietnam is, Hanoi, Ho,2, Min, Ho Chi Min,7.482649798194568,788.4791666666666,7,1.6566978956689127e-05
+The capital of Vietnam is, Hanoi, Ho,3,h, Ho Chi Minh,6.418660596013069,1050.7708333333333,99,1.1409867965994636e-06
+The capital of Vietnam is, Hanoi, Ho,4, City, Ho Chi Minh City,6.660185903310776,428.7083333333333,51,6.368244794430211e-05
+The freezing point of water is, 0, 32,0, -, -,5.9476687759160995,1712.125,181,3.4400894946884364e-05
+The freezing point of water is, 0, 32,1,196, -196,7.227289974689484,500.9166666666667,65,9.341600525658578e-05
+The freezing point of water is, 0, 32,2,., -196.,4.614655688405037,1842.5,440,4.395479481900111e-05
+The freezing point of water is, 0, 32,3,2, -196.2,7.27030773460865,372.6666666666667,24,4.321465894463472e-05
+The freezing point of water is, 0, 32,4, degrees, -196.2 degrees,7.115926844378312,894.4166666666666,62,4.361675019026734e-05
+The capital of Pakistan is, Islam, Karachi,0, Islamabad, Islamabad,1.5169262861212094,18938.083333333332,587,1.4036653510629549e-06
+The capital of Pakistan is, Islam, Karachi,1,","," Islamabad,",5.1283065478007,1910.0,164,8.19172419141978e-05
+The capital of Pakistan is, Islam, Karachi,2, the," Islamabad, the",4.556574349602063,4178.708333333333,296,3.26033441524487e-05
+The capital of Pakistan is, Islam, Karachi,3, country," Islamabad, the country",4.489899391929309,2101.8125,359,6.522407147713238e-07
+The capital of Pakistan is, Islam, Karachi,4,'s," Islamabad, the country's",5.2240183254082995,2480.3541666666665,358,1.4692070180899464e-05
+The highest waterfall in the world is, Angel, Niagara,0, located, located,1.4163375310599804,14573.895833333334,6259,7.750024622055207e-08
+The highest waterfall in the world is, Angel, Niagara,1, in, located in,2.9087184170881906,8502.708333333334,2696,1.1295547665213235e-05
+The highest waterfall in the world is, Angel, Niagara,2, the, located in the,3.268295928835869,6205.583333333333,2282,1.8305363482795656e-05
+The highest waterfall in the world is, Angel, Niagara,3, town, located in the town,1.2856091695527236,16785.020833333332,3741,1.9801640860350744e-07
+The highest waterfall in the world is, Angel, Niagara,4, of, located in the town of,4.447889730334282,3925.8958333333335,846,0.00018594914581626654
+The capital of Tanzania is, Dod, Dar,0, the, the,2.8008050341159105,9761.645833333334,1995,6.776508598704822e-06
+The capital of Tanzania is, Dod, Dar,1, largest, the largest,3.0503229772051177,8259.125,3518,1.1857396486902871e-07
+The capital of Tanzania is, Dod, Dar,2, city, the largest city,2.510757169996699,9868.791666666666,2914,2.3294053619338229e-07
+The capital of Tanzania is, Dod, Dar,3, in, the largest city in,3.1238469295203686,8003.6875,1551,3.36828840374892e-08
+The capital of Tanzania is, Dod, Dar,4, Africa, the largest city in Africa,-0.188752052684625,26519.145833333332,14418,1.1257232479522372e-08

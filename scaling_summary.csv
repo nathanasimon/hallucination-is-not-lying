@@ -1,0 +1,5 @@
+model,params,n_layers,n_halluc,n_truth,pct_early,pct_never,mean_max_recovery
+gpt2,124M,12,12,8,0.1,0.1,0.7806496645065765
+gpt2-medium,355M,24,13,7,0.3,0.1,0.7815008401995901
+gpt2-large,774M,36,13,7,0.2,0.1,0.6823158901524787
+gpt2-xl,1.5B,48,8,12,0.25,0.25,0.6333784587090568

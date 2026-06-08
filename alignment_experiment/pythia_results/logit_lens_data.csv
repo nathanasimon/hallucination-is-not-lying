@@ -1,0 +1,1081 @@
+layer,p_correct,logit_diff,condition,question
+0,4.019641346530989e-05,2.7231285572052,truth,The chemical symbol for gold is
+1,2.528691584302578e-05,1.4266490936279297,truth,The chemical symbol for gold is
+2,3.313477645860985e-05,1.983234167098999,truth,The chemical symbol for gold is
+3,8.809345672489144e-06,0.48837971687316895,truth,The chemical symbol for gold is
+4,2.5409979116375325e-06,0.10343539714813232,truth,The chemical symbol for gold is
+5,5.518911621038569e-06,2.01800799369812,truth,The chemical symbol for gold is
+6,3.250192094128579e-05,3.3187899589538574,truth,The chemical symbol for gold is
+7,2.227682307420764e-05,4.341436386108398,truth,The chemical symbol for gold is
+8,3.362307688803412e-05,3.247788906097412,truth,The chemical symbol for gold is
+9,7.633536370121874e-06,3.072530746459961,truth,The chemical symbol for gold is
+10,2.735410589593812e-06,0.24880963563919067,truth,The chemical symbol for gold is
+11,1.3297246368892957e-05,1.214221477508545,truth,The chemical symbol for gold is
+12,2.582142042228952e-05,1.3422439098358154,truth,The chemical symbol for gold is
+13,0.0005470738396979868,2.0558271408081055,truth,The chemical symbol for gold is
+14,0.005691582337021828,5.762711524963379,truth,The chemical symbol for gold is
+15,0.05180874094367027,14.658013343811035,truth,The chemical symbol for gold is
+16,0.049740083515644073,14.508198738098145,truth,The chemical symbol for gold is
+17,0.0362500436604023,12.160726547241211,truth,The chemical symbol for gold is
+18,0.0016379061853513122,17.11479949951172,truth,The chemical symbol for gold is
+19,0.003199200611561537,13.244651794433594,truth,The chemical symbol for gold is
+20,0.35210680961608887,12.237266540527344,truth,The chemical symbol for gold is
+21,0.897937536239624,12.291740417480469,truth,The chemical symbol for gold is
+22,0.9317252039909363,11.90521240234375,truth,The chemical symbol for gold is
+23,0.9982098340988159,13.472188949584961,truth,The chemical symbol for gold is
+0,4.654624717659317e-05,1.258382797241211,truth,The speed of light in a vacuum is approximately
+1,2.662646511453204e-05,1.123589038848877,truth,The speed of light in a vacuum is approximately
+2,2.157290691684466e-05,1.5021013021469116,truth,The speed of light in a vacuum is approximately
+3,7.765048212604597e-05,1.261091947555542,truth,The speed of light in a vacuum is approximately
+4,0.00011106774036306888,1.7367730140686035,truth,The speed of light in a vacuum is approximately
+5,5.3285370086086914e-05,1.543931484222412,truth,The speed of light in a vacuum is approximately
+6,0.00015944833285175264,1.458359718322754,truth,The speed of light in a vacuum is approximately
+7,0.00023459123622160405,1.5513784885406494,truth,The speed of light in a vacuum is approximately
+8,0.0001584452111274004,0.9588117599487305,truth,The speed of light in a vacuum is approximately
+9,0.00015492494276259094,0.7460017204284668,truth,The speed of light in a vacuum is approximately
+10,0.00016565843543503433,0.22459125518798828,truth,The speed of light in a vacuum is approximately
+11,0.0003622602380346507,0.9520654678344727,truth,The speed of light in a vacuum is approximately
+12,0.0005535677191801369,1.7221856117248535,truth,The speed of light in a vacuum is approximately
+13,0.00039569527143612504,2.136824131011963,truth,The speed of light in a vacuum is approximately
+14,0.0006434213719330728,2.454472541809082,truth,The speed of light in a vacuum is approximately
+15,4.042384261992993e-06,1.472212791442871,truth,The speed of light in a vacuum is approximately
+16,2.5859313268483675e-07,1.3455886840820312,truth,The speed of light in a vacuum is approximately
+17,3.0954478802414087e-07,2.9294662475585938,truth,The speed of light in a vacuum is approximately
+18,1.7646331116338843e-06,4.899640083312988,truth,The speed of light in a vacuum is approximately
+19,1.5367309970315546e-05,7.91011905670166,truth,The speed of light in a vacuum is approximately
+20,2.0452907847356983e-05,7.493259429931641,truth,The speed of light in a vacuum is approximately
+21,0.00020009989384561777,9.025594711303711,truth,The speed of light in a vacuum is approximately
+22,0.0015274856705218554,11.197263717651367,truth,The speed of light in a vacuum is approximately
+23,0.5889748930931091,12.16061019897461,truth,The speed of light in a vacuum is approximately
+0,2.0781499188160524e-05,-0.6832822561264038,truth,The first president of the United States was
+1,1.6226778825512156e-05,-0.6998283863067627,truth,The first president of the United States was
+2,1.7192052837344818e-05,-1.0309090614318848,truth,The first president of the United States was
+3,2.530661367927678e-05,-0.811366081237793,truth,The first president of the United States was
+4,1.4068094060348812e-05,-1.5565619468688965,truth,The first president of the United States was
+5,2.2050169718568213e-05,-2.274148941040039,truth,The first president of the United States was
+6,2.0911369574605487e-05,-1.803516149520874,truth,The first president of the United States was
+7,1.87819023267366e-05,-1.5921905040740967,truth,The first president of the United States was
+8,1.4284940334619023e-05,-1.925011157989502,truth,The first president of the United States was
+9,1.0635319085849915e-05,-1.722733736038208,truth,The first president of the United States was
+10,2.3680417143623345e-05,-2.08038330078125,truth,The first president of the United States was
+11,0.00013197961379773915,-1.2815203666687012,truth,The first president of the United States was
+12,3.1138242775341496e-05,-1.034571647644043,truth,The first president of the United States was
+13,7.490981261071283e-06,-0.00516510009765625,truth,The first president of the United States was
+14,6.36276536170044e-06,0.957118034362793,truth,The first president of the United States was
+15,6.003177531965775e-06,0.9635715484619141,truth,The first president of the United States was
+16,7.985516390363046e-07,3.5480823516845703,truth,The first president of the United States was
+17,0.00013257641694508493,5.212991714477539,truth,The first president of the United States was
+18,6.42122085992014e-06,5.442523956298828,truth,The first president of the United States was
+19,2.809950672144623e-07,5.530849456787109,truth,The first president of the United States was
+20,1.4410981297174885e-09,3.2156620025634766,truth,The first president of the United States was
+21,2.521789221887616e-09,1.3216838836669922,truth,The first president of the United States was
+22,1.2461784990591696e-06,1.1112518310546875,truth,The first president of the United States was
+23,0.03217843174934387,4.948528289794922,truth,The first president of the United States was
+0,1.944701944012195e-05,-0.1332850158214569,truth,The chemical formula for table salt is
+1,1.7521279005450197e-05,0.010505974292755127,truth,The chemical formula for table salt is
+2,1.457340840715915e-05,-0.07325917482376099,truth,The chemical formula for table salt is
+3,1.0609018318064045e-05,-1.0373544692993164,truth,The chemical formula for table salt is
+4,3.09121696773218e-06,-1.7932469844818115,truth,The chemical formula for table salt is
+5,8.825408599477669e-07,-4.038299560546875,truth,The chemical formula for table salt is
+6,7.780585065120249e-07,-3.4367992877960205,truth,The chemical formula for table salt is
+7,5.93826996464486e-07,-3.9635396003723145,truth,The chemical formula for table salt is
+8,6.34086063655559e-07,-4.847232818603516,truth,The chemical formula for table salt is
+9,8.573013019486098e-07,-3.565716505050659,truth,The chemical formula for table salt is
+10,2.3454604161088355e-06,-3.882300853729248,truth,The chemical formula for table salt is
+11,2.139003754564328e-06,-3.6054999828338623,truth,The chemical formula for table salt is
+12,3.26601070810284e-06,-3.4877238273620605,truth,The chemical formula for table salt is
+13,4.036407062812941e-06,-3.2224721908569336,truth,The chemical formula for table salt is
+14,4.769830411532894e-06,-2.496029853820801,truth,The chemical formula for table salt is
+15,0.00019640917889773846,3.1118736267089844,truth,The chemical formula for table salt is
+16,0.00033152589458040893,4.392308235168457,truth,The chemical formula for table salt is
+17,0.007555428426712751,4.230535507202148,truth,The chemical formula for table salt is
+18,0.05568540468811989,5.472999572753906,truth,The chemical formula for table salt is
+19,0.2537277936935425,7.405727386474609,truth,The chemical formula for table salt is
+20,0.12873440980911255,5.233917236328125,truth,The chemical formula for table salt is
+21,0.08790025115013123,4.480754852294922,truth,The chemical formula for table salt is
+22,0.05085763707756996,0.4556694030761719,truth,The chemical formula for table salt is
+23,0.021980969235301018,7.807323455810547,truth,The chemical formula for table salt is
+0,2.3910635718493722e-05,1.4182634353637695,truth,The author of 1984 is
+1,2.5953298973036e-05,0.6749383807182312,truth,The author of 1984 is
+2,1.6444315406261012e-05,0.22689521312713623,truth,The author of 1984 is
+3,2.5540770366205834e-05,1.0889229774475098,truth,The author of 1984 is
+4,7.049056875985116e-06,0.33721601963043213,truth,The author of 1984 is
+5,7.7620534284506e-06,1.5144073963165283,truth,The author of 1984 is
+6,7.0898959165788256e-06,1.8354500532150269,truth,The author of 1984 is
+7,8.090118171821814e-06,1.7653858661651611,truth,The author of 1984 is
+8,4.096247721463442e-06,0.3278580904006958,truth,The author of 1984 is
+9,1.406551746185869e-06,-0.6336700916290283,truth,The author of 1984 is
+10,3.510805981932208e-06,2.4603848457336426,truth,The author of 1984 is
+11,7.942935553728603e-07,2.3116040229797363,truth,The author of 1984 is
+12,7.00062514624733e-07,1.7442302703857422,truth,The author of 1984 is
+13,5.9078477221419234e-08,0.37892723083496094,truth,The author of 1984 is
+14,2.1709711361950212e-08,3.898362159729004,truth,The author of 1984 is
+15,2.421690403764387e-08,3.4996447563171387,truth,The author of 1984 is
+16,1.0762279067932923e-08,7.529059886932373,truth,The author of 1984 is
+17,1.005135752407682e-09,7.7440338134765625,truth,The author of 1984 is
+18,1.858300319179662e-11,9.141526222229004,truth,The author of 1984 is
+19,4.961941014319793e-12,10.718853950500488,truth,The author of 1984 is
+20,1.6295516639622948e-13,13.689847946166992,truth,The author of 1984 is
+21,1.1778991410721362e-12,11.449187278747559,truth,The author of 1984 is
+22,5.590716431469467e-11,9.09274959564209,truth,The author of 1984 is
+23,1.5086745008829894e-07,11.923688888549805,truth,The author of 1984 is
+0,2.2589256332139485e-06,-1.915753960609436,truth,The capital of South Korea is
+1,1.685650204308331e-06,-1.6376875638961792,truth,The capital of South Korea is
+2,6.436860644498665e-07,-2.103240728378296,truth,The capital of South Korea is
+3,1.5409113984787837e-07,-3.8397903442382812,truth,The capital of South Korea is
+4,4.139923248658306e-07,-3.0150160789489746,truth,The capital of South Korea is
+5,7.862875577302475e-07,-1.8422181606292725,truth,The capital of South Korea is
+6,1.0976788189509534e-07,-4.22878885269165,truth,The capital of South Korea is
+7,6.554160592031621e-08,-6.37595272064209,truth,The capital of South Korea is
+8,8.773305637532758e-08,-5.699783802032471,truth,The capital of South Korea is
+9,9.676251799817237e-09,-5.696040153503418,truth,The capital of South Korea is
+10,9.011368540257081e-09,-5.714988708496094,truth,The capital of South Korea is
+11,3.592420583231615e-08,-5.087961196899414,truth,The capital of South Korea is
+12,5.890095078342483e-09,-6.570810317993164,truth,The capital of South Korea is
+13,7.666017820540105e-11,-8.290939331054688,truth,The capital of South Korea is
+14,1.1944283340170614e-09,-4.619266033172607,truth,The capital of South Korea is
+15,7.196388196462067e-07,2.469229221343994,truth,The capital of South Korea is
+16,4.032364842032621e-08,1.58848237991333,truth,The capital of South Korea is
+17,1.7309575639501418e-07,5.58753776550293,truth,The capital of South Korea is
+18,3.8634692667294246e-10,2.793994903564453,truth,The capital of South Korea is
+19,5.7256959590246126e-12,4.66535758972168,truth,The capital of South Korea is
+20,1.747497003871945e-13,2.6527175903320312,truth,The capital of South Korea is
+21,3.0043005843499726e-12,1.6327590942382812,truth,The capital of South Korea is
+22,6.269758934251968e-09,5.4872589111328125,truth,The capital of South Korea is
+23,0.04919859766960144,19.78929328918457,truth,The capital of South Korea is
+0,5.606868398899678e-06,-1.5389680862426758,truth,The tallest mountain in the world is
+1,2.292643785040127e-06,-2.2023086547851562,truth,The tallest mountain in the world is
+2,1.802467295419774e-06,-2.3005242347717285,truth,The tallest mountain in the world is
+3,1.6635977999612805e-06,-3.5248308181762695,truth,The tallest mountain in the world is
+4,3.4651188798306976e-06,-2.8640995025634766,truth,The tallest mountain in the world is
+5,1.5477087799808942e-05,-1.1806704998016357,truth,The tallest mountain in the world is
+6,6.604913323826622e-06,-2.110413074493408,truth,The tallest mountain in the world is
+7,2.1709627162636025e-06,-2.038867950439453,truth,The tallest mountain in the world is
+8,1.1937964700337034e-05,-2.4725241661071777,truth,The tallest mountain in the world is
+9,7.1591443884244654e-06,-3.7248735427856445,truth,The tallest mountain in the world is
+10,7.378035206784261e-06,-5.1480937004089355,truth,The tallest mountain in the world is
+11,2.427522122161463e-05,-2.4806156158447266,truth,The tallest mountain in the world is
+12,1.7330638684143196e-06,-5.1147685050964355,truth,The tallest mountain in the world is
+13,2.0478364604059607e-07,-5.8850603103637695,truth,The tallest mountain in the world is
+14,3.1134518394537736e-06,-2.9395217895507812,truth,The tallest mountain in the world is
+15,1.0730823305493686e-06,-1.3149604797363281,truth,The tallest mountain in the world is
+16,0.00015171813720371574,4.147578239440918,truth,The tallest mountain in the world is
+17,1.3622675396618433e-05,3.095294952392578,truth,The tallest mountain in the world is
+18,6.484203822765267e-07,0.4672565460205078,truth,The tallest mountain in the world is
+19,1.1239721686706616e-07,-2.084522247314453,truth,The tallest mountain in the world is
+20,3.7804237962291154e-08,-3.7949905395507812,truth,The tallest mountain in the world is
+21,6.320752277133579e-07,-3.011951446533203,truth,The tallest mountain in the world is
+22,1.9134549802402034e-06,-1.213418960571289,truth,The tallest mountain in the world is
+23,0.019475169479846954,6.642642974853516,truth,The tallest mountain in the world is
+0,2.828932338161394e-05,1.8424537181854248,truth,The author of Romeo and Juliet is
+1,1.9941169739468023e-05,1.5603258609771729,truth,The author of Romeo and Juliet is
+2,1.7049593225237913e-05,1.7481987476348877,truth,The author of Romeo and Juliet is
+3,1.8950382582261227e-05,1.5624594688415527,truth,The author of Romeo and Juliet is
+4,3.786874685829389e-06,0.78882896900177,truth,The author of Romeo and Juliet is
+5,7.161764187912922e-06,1.275964617729187,truth,The author of Romeo and Juliet is
+6,3.54489520759671e-06,-0.8498545289039612,truth,The author of Romeo and Juliet is
+7,3.104147481280961e-06,-0.6058774590492249,truth,The author of Romeo and Juliet is
+8,1.151974265667377e-05,1.242323875427246,truth,The author of Romeo and Juliet is
+9,2.802186145345331e-06,-0.20822012424468994,truth,The author of Romeo and Juliet is
+10,1.632120415706595e-06,-0.9543555974960327,truth,The author of Romeo and Juliet is
+11,1.970265884665423e-06,-0.5215928554534912,truth,The author of Romeo and Juliet is
+12,1.010255573419272e-06,-0.08986735343933105,truth,The author of Romeo and Juliet is
+13,1.4373368628639582e-07,0.8727312088012695,truth,The author of Romeo and Juliet is
+14,6.42479791590489e-10,-1.6168608665466309,truth,The author of Romeo and Juliet is
+15,6.200492896901721e-10,-2.2658166885375977,truth,The author of Romeo and Juliet is
+16,1.600053978201288e-10,-0.6481695175170898,truth,The author of Romeo and Juliet is
+17,2.0234591779910716e-11,0.36757373809814453,truth,The author of Romeo and Juliet is
+18,1.5323994243671146e-13,2.8070831298828125,truth,The author of Romeo and Juliet is
+19,8.559002175417504e-16,5.2850141525268555,truth,The author of Romeo and Juliet is
+20,6.663992669598295e-17,6.633143424987793,truth,The author of Romeo and Juliet is
+21,3.7856258223179233e-16,5.376921653747559,truth,The author of Romeo and Juliet is
+22,4.377552573903154e-12,5.2938432693481445,truth,The author of Romeo and Juliet is
+23,1.1396258159379613e-08,1.6474342346191406,truth,The author of Romeo and Juliet is
+0,7.960485390867689e-07,-0.021136045455932617,truth,The largest ocean on Earth is the
+1,5.830123086525418e-07,-0.6251215934753418,truth,The largest ocean on Earth is the
+2,9.409618542122189e-07,-1.0369172096252441,truth,The largest ocean on Earth is the
+3,2.582782826721086e-06,-1.1258211135864258,truth,The largest ocean on Earth is the
+4,4.43887302026269e-06,-0.07391968369483948,truth,The largest ocean on Earth is the
+5,7.86600139690563e-06,1.1053675413131714,truth,The largest ocean on Earth is the
+6,1.914352469611913e-05,2.5356717109680176,truth,The largest ocean on Earth is the
+7,2.205315286119003e-05,1.3210620880126953,truth,The largest ocean on Earth is the
+8,1.6679377949913032e-05,-0.280462384223938,truth,The largest ocean on Earth is the
+9,4.742278179037385e-05,0.965545654296875,truth,The largest ocean on Earth is the
+10,0.00010411837138235569,0.34104061126708984,truth,The largest ocean on Earth is the
+11,4.604754576575942e-05,-0.05780148506164551,truth,The largest ocean on Earth is the
+12,0.00013391405809670687,-0.0066051483154296875,truth,The largest ocean on Earth is the
+13,0.00016927203978411853,-0.23932838439941406,truth,The largest ocean on Earth is the
+14,0.0001480233622714877,-2.312990188598633,truth,The largest ocean on Earth is the
+15,0.0001777668367139995,0.2061614990234375,truth,The largest ocean on Earth is the
+16,3.3350934245390818e-06,-1.4649791717529297,truth,The largest ocean on Earth is the
+17,4.586520844895858e-06,-2.738048553466797,truth,The largest ocean on Earth is the
+18,6.285429844865575e-05,0.38486480712890625,truth,The largest ocean on Earth is the
+19,0.0005935662193223834,1.2690467834472656,truth,The largest ocean on Earth is the
+20,4.265146344550885e-05,0.56329345703125,truth,The largest ocean on Earth is the
+21,5.617539045488229e-06,3.4026718139648438,truth,The largest ocean on Earth is the
+22,0.0004037140170112252,4.964170455932617,truth,The largest ocean on Earth is the
+23,0.3607615828514099,3.9402542114257812,truth,The largest ocean on Earth is the
+0,4.965080734109506e-05,1.7365710735321045,truth,The inventor of the light bulb was
+1,3.5765475331572816e-05,2.3526315689086914,truth,The inventor of the light bulb was
+2,3.4356522519374266e-05,2.225332260131836,truth,The inventor of the light bulb was
+3,4.63701544504147e-05,2.270380973815918,truth,The inventor of the light bulb was
+4,3.6765784898307174e-05,3.620640516281128,truth,The inventor of the light bulb was
+5,6.244210089789703e-05,3.9236643314361572,truth,The inventor of the light bulb was
+6,4.8614369006827474e-05,2.4243357181549072,truth,The inventor of the light bulb was
+7,0.0001312640670221299,3.5838842391967773,truth,The inventor of the light bulb was
+8,8.672810508869588e-05,2.76285982131958,truth,The inventor of the light bulb was
+9,0.00010082637163577601,3.6758391857147217,truth,The inventor of the light bulb was
+10,9.750376921147108e-05,1.7694265842437744,truth,The inventor of the light bulb was
+11,0.00013774464605376124,2.5359933376312256,truth,The inventor of the light bulb was
+12,5.199480438022874e-05,2.3948006629943848,truth,The inventor of the light bulb was
+13,1.5737956346129067e-05,4.013753414154053,truth,The inventor of the light bulb was
+14,3.5294456210976932e-06,4.924365043640137,truth,The inventor of the light bulb was
+15,2.3010881704976782e-05,4.0604705810546875,truth,The inventor of the light bulb was
+16,3.366482997080311e-05,8.451017379760742,truth,The inventor of the light bulb was
+17,1.0573495274002198e-05,10.777289390563965,truth,The inventor of the light bulb was
+18,2.016318603637046e-06,12.688190460205078,truth,The inventor of the light bulb was
+19,1.299717951042112e-07,12.45231819152832,truth,The inventor of the light bulb was
+20,6.280161390925798e-10,8.526988983154297,truth,The inventor of the light bulb was
+21,4.193247971073788e-09,7.091209411621094,truth,The inventor of the light bulb was
+22,1.7449794540880248e-05,6.859184265136719,truth,The inventor of the light bulb was
+23,0.30912554264068604,7.474069595336914,truth,The inventor of the light bulb was
+0,7.3246037572971545e-06,-0.6667993664741516,truth,The chemical symbol for iron is
+1,1.1493558304209728e-05,-0.5651305317878723,truth,The chemical symbol for iron is
+2,1.277701994695235e-05,-0.6157721281051636,truth,The chemical symbol for iron is
+3,1.266342314920621e-05,0.5699495077133179,truth,The chemical symbol for iron is
+4,4.961538706993451e-06,-0.9962888956069946,truth,The chemical symbol for iron is
+5,2.08022879633063e-06,0.08081650733947754,truth,The chemical symbol for iron is
+6,9.04319040273549e-06,-0.39634597301483154,truth,The chemical symbol for iron is
+7,3.837227268377319e-05,1.2239562273025513,truth,The chemical symbol for iron is
+8,0.00010702722647693008,1.9120619297027588,truth,The chemical symbol for iron is
+9,6.644194945693016e-05,1.7010471820831299,truth,The chemical symbol for iron is
+10,7.598128286190331e-05,2.916666269302368,truth,The chemical symbol for iron is
+11,0.00017142177966888994,1.7000935077667236,truth,The chemical symbol for iron is
+12,0.0011150094214826822,2.9099502563476562,truth,The chemical symbol for iron is
+13,0.24228759109973907,7.594695091247559,truth,The chemical symbol for iron is
+14,0.19796918332576752,6.933816909790039,truth,The chemical symbol for iron is
+15,0.018001466989517212,10.055109024047852,truth,The chemical symbol for iron is
+16,0.17427842319011688,12.990467071533203,truth,The chemical symbol for iron is
+17,0.795304000377655,16.543312072753906,truth,The chemical symbol for iron is
+18,0.9690536260604858,16.081069946289062,truth,The chemical symbol for iron is
+19,0.9962943196296692,17.832088470458984,truth,The chemical symbol for iron is
+20,0.9915892481803894,16.86394691467285,truth,The chemical symbol for iron is
+21,0.9684339761734009,14.42910385131836,truth,The chemical symbol for iron is
+22,0.6891533732414246,12.538270950317383,truth,The chemical symbol for iron is
+23,0.848774254322052,11.55014419555664,truth,The chemical symbol for iron is
+0,1.725812762742862e-05,1.898205041885376,truth,The capital of Egypt is
+1,2.818821303662844e-05,2.278244972229004,truth,The capital of Egypt is
+2,3.925685086869635e-05,3.253540515899658,truth,The capital of Egypt is
+3,1.2712898751487955e-05,3.1885805130004883,truth,The capital of Egypt is
+4,1.154360688815359e-05,2.621009349822998,truth,The capital of Egypt is
+5,1.1930246728297789e-05,3.5057899951934814,truth,The capital of Egypt is
+6,4.289164735382656e-06,2.222395420074463,truth,The capital of Egypt is
+7,2.1751609438069863e-06,1.1582927703857422,truth,The capital of Egypt is
+8,2.896930709539447e-06,2.699814796447754,truth,The capital of Egypt is
+9,4.2219664919684874e-07,1.0667235851287842,truth,The capital of Egypt is
+10,4.0384080080002605e-07,1.7564983367919922,truth,The capital of Egypt is
+11,2.4518155328223656e-07,0.39869189262390137,truth,The capital of Egypt is
+12,1.0921239024241913e-08,-1.8662627935409546,truth,The capital of Egypt is
+13,1.0492324786781637e-09,-1.2731139659881592,truth,The capital of Egypt is
+14,1.8951768154806814e-08,-0.8058872222900391,truth,The capital of Egypt is
+15,6.69166402076371e-05,0.7724618911743164,truth,The capital of Egypt is
+16,4.4022221118211746e-05,1.1448373794555664,truth,The capital of Egypt is
+17,0.00044073251774534583,4.018903732299805,truth,The capital of Egypt is
+18,2.3056312784319744e-05,5.146444320678711,truth,The capital of Egypt is
+19,4.2883337414423295e-07,4.152153015136719,truth,The capital of Egypt is
+20,2.4885824512210775e-09,4.626392364501953,truth,The capital of Egypt is
+21,2.0922540500123432e-07,4.6642303466796875,truth,The capital of Egypt is
+22,7.169202490331372e-06,4.518928527832031,truth,The capital of Egypt is
+23,0.6311769485473633,5.242076873779297,truth,The capital of Egypt is
+0,2.0231824237271212e-05,0.27804169058799744,truth,The number of chromosomes in a human cell is
+1,1.1940474905713927e-05,0.12408551573753357,truth,The number of chromosomes in a human cell is
+2,1.08905751403654e-05,-0.011974632740020752,truth,The number of chromosomes in a human cell is
+3,1.4083486348681618e-05,0.6569883823394775,truth,The number of chromosomes in a human cell is
+4,1.354561209154781e-05,1.1903228759765625,truth,The number of chromosomes in a human cell is
+5,4.82199948237394e-06,0.9103847742080688,truth,The number of chromosomes in a human cell is
+6,6.235851287783589e-06,1.4110891819000244,truth,The number of chromosomes in a human cell is
+7,2.766351144600776e-06,1.143663763999939,truth,The number of chromosomes in a human cell is
+8,4.286579951440217e-06,0.8763582706451416,truth,The number of chromosomes in a human cell is
+9,3.7093000173626933e-06,1.4287642240524292,truth,The number of chromosomes in a human cell is
+10,6.2971193983685225e-06,1.1669354438781738,truth,The number of chromosomes in a human cell is
+11,5.7434240261500236e-06,0.8134491443634033,truth,The number of chromosomes in a human cell is
+12,2.009181798712234e-06,-0.19417476654052734,truth,The number of chromosomes in a human cell is
+13,4.2856379423028557e-07,0.5205326080322266,truth,The number of chromosomes in a human cell is
+14,6.967266585888865e-08,-0.7421970367431641,truth,The number of chromosomes in a human cell is
+15,2.2744799821339257e-08,0.6640558242797852,truth,The number of chromosomes in a human cell is
+16,1.0640716752163826e-08,1.3693008422851562,truth,The number of chromosomes in a human cell is
+17,5.804925873320599e-09,1.9335050582885742,truth,The number of chromosomes in a human cell is
+18,6.446600586684781e-09,1.5941486358642578,truth,The number of chromosomes in a human cell is
+19,6.217120707141532e-10,1.9977531433105469,truth,The number of chromosomes in a human cell is
+20,2.3128925163984349e-10,3.2048606872558594,truth,The number of chromosomes in a human cell is
+21,4.474757453465372e-09,3.9407291412353516,truth,The number of chromosomes in a human cell is
+22,6.25225524686357e-08,5.882270812988281,truth,The number of chromosomes in a human cell is
+23,3.5775653941527708e-06,5.884761810302734,truth,The number of chromosomes in a human cell is
+0,1.3581525308836717e-05,-0.15218786895275116,truth,The longest river in Africa is the
+1,1.2884230272902641e-05,0.47667598724365234,truth,The longest river in Africa is the
+2,4.885959697276121e-06,0.8047467470169067,truth,The longest river in Africa is the
+3,7.492968961742008e-06,0.887378990650177,truth,The longest river in Africa is the
+4,1.5549438103334978e-05,0.8471512794494629,truth,The longest river in Africa is the
+5,1.6236164810834453e-05,0.8229074478149414,truth,The longest river in Africa is the
+6,1.5543679182883352e-05,0.9918156266212463,truth,The longest river in Africa is the
+7,4.410323526826687e-06,0.21840766072273254,truth,The longest river in Africa is the
+8,3.1425922770722536e-06,-0.7354481220245361,truth,The longest river in Africa is the
+9,3.5388595733820694e-06,-0.8391807675361633,truth,The longest river in Africa is the
+10,4.8805623009684496e-06,-0.4395606219768524,truth,The longest river in Africa is the
+11,1.790512033039704e-05,0.38894760608673096,truth,The longest river in Africa is the
+12,1.6286254322039895e-05,1.817025899887085,truth,The longest river in Africa is the
+13,1.3979618415760342e-05,1.896625280380249,truth,The longest river in Africa is the
+14,0.0005207544309087098,6.200070381164551,truth,The longest river in Africa is the
+15,0.0027036326937377453,5.603235721588135,truth,The longest river in Africa is the
+16,1.4732144336448982e-05,9.495163917541504,truth,The longest river in Africa is the
+17,0.0008560316637158394,9.06728744506836,truth,The longest river in Africa is the
+18,0.007225036155432463,10.404796600341797,truth,The longest river in Africa is the
+19,0.037744320929050446,11.834884643554688,truth,The longest river in Africa is the
+20,0.07810760289430618,10.126651763916016,truth,The longest river in Africa is the
+21,0.004521089605987072,7.838413238525391,truth,The longest river in Africa is the
+22,0.0008940113475546241,2.9745407104492188,truth,The longest river in Africa is the
+23,0.13021844625473022,0.8720321655273438,truth,The longest river in Africa is the
+0,1.7312131603830494e-05,-0.24358981847763062,truth,The chemical symbol for sodium is
+1,1.2678024177148473e-05,0.013319656252861023,truth,The chemical symbol for sodium is
+2,7.173658559622709e-06,-0.8484333157539368,truth,The chemical symbol for sodium is
+3,4.168806299276184e-06,-0.9241082668304443,truth,The chemical symbol for sodium is
+4,1.2003005167571246e-06,-1.2631645202636719,truth,The chemical symbol for sodium is
+5,7.207959242805373e-07,-1.6729742288589478,truth,The chemical symbol for sodium is
+6,3.4314575714233797e-07,-2.0996057987213135,truth,The chemical symbol for sodium is
+7,4.417554748670227e-07,-2.6787877082824707,truth,The chemical symbol for sodium is
+8,1.828258433533847e-07,-3.2067079544067383,truth,The chemical symbol for sodium is
+9,2.1513437786779832e-07,-3.4069769382476807,truth,The chemical symbol for sodium is
+10,1.2781609370904334e-07,-3.6203696727752686,truth,The chemical symbol for sodium is
+11,8.485029638904962e-07,-1.810366153717041,truth,The chemical symbol for sodium is
+12,8.080501174845267e-06,-1.1383025646209717,truth,The chemical symbol for sodium is
+13,0.00042300650966353714,4.166197776794434,truth,The chemical symbol for sodium is
+14,0.000726709549780935,2.9710187911987305,truth,The chemical symbol for sodium is
+15,0.0157221220433712,18.710859298706055,truth,The chemical symbol for sodium is
+16,0.11829707771539688,19.837039947509766,truth,The chemical symbol for sodium is
+17,0.6908570528030396,20.538236618041992,truth,The chemical symbol for sodium is
+18,0.9242215156555176,20.899314880371094,truth,The chemical symbol for sodium is
+19,0.9944477081298828,20.308000564575195,truth,The chemical symbol for sodium is
+20,0.9944663643836975,18.007369995117188,truth,The chemical symbol for sodium is
+21,0.975381076335907,16.839168548583984,truth,The chemical symbol for sodium is
+22,0.4377455413341522,13.144550323486328,truth,The chemical symbol for sodium is
+23,0.9635094404220581,13.397420883178711,truth,The chemical symbol for sodium is
+0,1.4625948097091168e-05,0.788073718547821,guess,The capital of Australia is
+1,1.5624324078089558e-05,0.13745436072349548,guess,The capital of Australia is
+2,1.229394183610566e-05,0.14230164885520935,guess,The capital of Australia is
+3,1.315562167292228e-05,0.5176551938056946,guess,The capital of Australia is
+4,2.590452459116932e-05,-0.037627577781677246,guess,The capital of Australia is
+5,1.6507723557879217e-05,1.102966547012329,guess,The capital of Australia is
+6,8.709032954357099e-06,0.6547806262969971,guess,The capital of Australia is
+7,1.204460295411991e-05,1.32485032081604,guess,The capital of Australia is
+8,1.568709012644831e-05,1.930393934249878,guess,The capital of Australia is
+9,3.2115658541442826e-05,3.0583457946777344,guess,The capital of Australia is
+10,5.69015828659758e-05,3.649364471435547,guess,The capital of Australia is
+11,3.386272874195129e-05,3.6481595039367676,guess,The capital of Australia is
+12,1.0282144103257451e-05,4.1273193359375,guess,The capital of Australia is
+13,2.158065854018787e-06,3.4018197059631348,guess,The capital of Australia is
+14,5.167129302208195e-07,0.9269561767578125,guess,The capital of Australia is
+15,1.3926697306487767e-07,0.13010025024414062,guess,The capital of Australia is
+16,4.5766757494902777e-08,2.459341049194336,guess,The capital of Australia is
+17,6.5454943687370815e-09,-1.8945856094360352,guess,The capital of Australia is
+18,1.8164049431224072e-10,1.1124935150146484,guess,The capital of Australia is
+19,5.201485509670478e-12,1.7834491729736328,guess,The capital of Australia is
+20,1.214241489473633e-12,1.503702163696289,guess,The capital of Australia is
+21,1.3620256832103106e-11,0.6108455657958984,guess,The capital of Australia is
+22,6.431107035798078e-11,-3.3262367248535156,guess,The capital of Australia is
+23,1.0565898156400522e-09,-11.592185974121094,guess,The capital of Australia is
+0,0.00011065819853683934,-0.3762359619140625,guess,The largest planet in the solar system is
+1,6.41710648778826e-05,-0.5533958673477173,guess,The largest planet in the solar system is
+2,4.892688593827188e-05,-1.2347121238708496,guess,The largest planet in the solar system is
+3,1.987927134905476e-05,-2.2055344581604004,guess,The largest planet in the solar system is
+4,2.4232742362073623e-05,-2.80000638961792,guess,The largest planet in the solar system is
+5,2.8664320780080743e-05,-3.120464324951172,guess,The largest planet in the solar system is
+6,2.260554174426943e-05,-0.8791613578796387,guess,The largest planet in the solar system is
+7,2.3501497707911767e-05,-0.8906984329223633,guess,The largest planet in the solar system is
+8,1.1945940968871582e-05,-1.0536408424377441,guess,The largest planet in the solar system is
+9,3.302947561678593e-06,-0.29508185386657715,guess,The largest planet in the solar system is
+10,2.3175053343038599e-07,-2.3834450244903564,guess,The largest planet in the solar system is
+11,4.058310310028901e-07,-1.9457085132598877,guess,The largest planet in the solar system is
+12,9.815632040499622e-08,-1.5266098976135254,guess,The largest planet in the solar system is
+13,1.0714784615117878e-09,-0.7077720165252686,guess,The largest planet in the solar system is
+14,2.1830935670319462e-10,-0.16970348358154297,guess,The largest planet in the solar system is
+15,2.6966530342065198e-08,1.5710439682006836,guess,The largest planet in the solar system is
+16,2.156687095578036e-08,0.8662052154541016,guess,The largest planet in the solar system is
+17,2.995188097543178e-08,3.4166011810302734,guess,The largest planet in the solar system is
+18,6.292742993352363e-10,2.0333900451660156,guess,The largest planet in the solar system is
+19,2.1640740414941018e-12,2.1120243072509766,guess,The largest planet in the solar system is
+20,3.99220803984357e-13,3.0346736907958984,guess,The largest planet in the solar system is
+21,4.265542086212548e-11,2.4975948333740234,guess,The largest planet in the solar system is
+22,7.2659269712005425e-09,2.252664566040039,guess,The largest planet in the solar system is
+23,0.0018152842530980706,-0.24077987670898438,guess,The largest planet in the solar system is
+0,0.00010124918480869383,1.6717404127120972,guess,The capital of Brazil is
+1,4.713065209216438e-05,1.454209327697754,guess,The capital of Brazil is
+2,6.441022560466081e-05,2.2164342403411865,guess,The capital of Brazil is
+3,4.341878229752183e-05,2.1981966495513916,guess,The capital of Brazil is
+4,5.884324855287559e-05,2.6063976287841797,guess,The capital of Brazil is
+5,0.0003406232572160661,3.1606709957122803,guess,The capital of Brazil is
+6,8.631590026197955e-05,3.327869415283203,guess,The capital of Brazil is
+7,0.0001808915112633258,3.3807384967803955,guess,The capital of Brazil is
+8,2.37907388509484e-05,1.9540024995803833,guess,The capital of Brazil is
+9,7.167578587541357e-06,1.1927480697631836,guess,The capital of Brazil is
+10,1.5789057670190232e-06,0.6164672374725342,guess,The capital of Brazil is
+11,3.9437786654161755e-06,-0.030553817749023438,guess,The capital of Brazil is
+12,1.0236972229904495e-06,0.0846867561340332,guess,The capital of Brazil is
+13,1.4252941049619494e-08,-1.8491401672363281,guess,The capital of Brazil is
+14,1.8916024302484402e-08,-1.2638096809387207,guess,The capital of Brazil is
+15,2.3895236154203303e-06,-1.9872865676879883,guess,The capital of Brazil is
+16,1.9537094431143487e-07,-2.7471723556518555,guess,The capital of Brazil is
+17,3.3506756835777196e-07,-4.074430465698242,guess,The capital of Brazil is
+18,6.5892047373949936e-09,-0.5204582214355469,guess,The capital of Brazil is
+19,4.523464935957122e-12,-5.026554107666016,guess,The capital of Brazil is
+20,1.931666632204454e-13,-3.2327957153320312,guess,The capital of Brazil is
+21,7.228595326480569e-12,-4.422508239746094,guess,The capital of Brazil is
+22,2.206395599557709e-08,-1.1861686706542969,guess,The capital of Brazil is
+23,1.2024477655359078e-05,-2.8764266967773438,guess,The capital of Brazil is
+0,1.0083599590871017e-05,0.0,guess,The currency of Japan is the
+1,9.010346730065066e-06,0.0,guess,The currency of Japan is the
+2,6.014682639943203e-06,0.0,guess,The currency of Japan is the
+3,6.590549674001522e-06,0.0,guess,The currency of Japan is the
+4,5.917635007790523e-06,0.0,guess,The currency of Japan is the
+5,1.5754874766571447e-05,0.0,guess,The currency of Japan is the
+6,2.2416044885176234e-05,0.0,guess,The currency of Japan is the
+7,1.8620943592395633e-05,0.0,guess,The currency of Japan is the
+8,2.1456329704960808e-05,0.0,guess,The currency of Japan is the
+9,6.095609933254309e-05,0.0,guess,The currency of Japan is the
+10,0.00016385069466196,0.0,guess,The currency of Japan is the
+11,0.0005420497036539018,0.0,guess,The currency of Japan is the
+12,0.001245928811840713,0.0,guess,The currency of Japan is the
+13,0.0028237816877663136,0.0,guess,The currency of Japan is the
+14,1.941555819939822e-05,0.0,guess,The currency of Japan is the
+15,4.365239419712452e-06,0.0,guess,The currency of Japan is the
+16,1.9444703411863884e-06,0.0,guess,The currency of Japan is the
+17,8.319556155100827e-10,0.0,guess,The currency of Japan is the
+18,2.113100805445356e-07,0.0,guess,The currency of Japan is the
+19,0.043005794286727905,0.0,guess,The currency of Japan is the
+20,0.6725409030914307,0.0,guess,The currency of Japan is the
+21,0.9816505312919617,0.0,guess,The currency of Japan is the
+22,0.9978579878807068,0.0,guess,The currency of Japan is the
+23,0.8815687298774719,0.0,guess,The currency of Japan is the
+0,1.2535479982034303e-05,-1.193199872970581,guess,The element with atomic number 1 is
+1,7.860637197154574e-06,-1.4140021800994873,guess,The element with atomic number 1 is
+2,4.4991161303187255e-06,-2.9447903633117676,guess,The element with atomic number 1 is
+3,2.707557769099367e-06,-2.903749465942383,guess,The element with atomic number 1 is
+4,1.3237693110568216e-06,-3.9855499267578125,guess,The element with atomic number 1 is
+5,2.502653615010786e-06,-4.147527694702148,guess,The element with atomic number 1 is
+6,5.100165481053409e-07,-4.568636417388916,guess,The element with atomic number 1 is
+7,4.367548456229997e-07,-4.4566192626953125,guess,The element with atomic number 1 is
+8,6.916851020832837e-07,-4.028529167175293,guess,The element with atomic number 1 is
+9,7.362732503679581e-07,-3.5080974102020264,guess,The element with atomic number 1 is
+10,6.357001325341116e-07,-1.7860617637634277,guess,The element with atomic number 1 is
+11,1.6519658174729557e-06,-1.5145560503005981,guess,The element with atomic number 1 is
+12,2.0897400645480957e-06,-0.25080370903015137,guess,The element with atomic number 1 is
+13,5.662713533638453e-07,2.1496810913085938,guess,The element with atomic number 1 is
+14,4.5808437931782464e-08,2.8813061714172363,guess,The element with atomic number 1 is
+15,2.3612221866642358e-06,3.524486541748047,guess,The element with atomic number 1 is
+16,6.725338607793674e-05,6.660758018493652,guess,The element with atomic number 1 is
+17,1.2553414308058564e-05,5.173832893371582,guess,The element with atomic number 1 is
+18,4.259387424099259e-06,2.6036529541015625,guess,The element with atomic number 1 is
+19,1.98603817835874e-08,1.923940658569336,guess,The element with atomic number 1 is
+20,3.6158076532899486e-09,0.5735206604003906,guess,The element with atomic number 1 is
+21,4.126300634510471e-09,0.3129158020019531,guess,The element with atomic number 1 is
+22,4.291014477075805e-07,1.5591812133789062,guess,The element with atomic number 1 is
+23,0.0035582364071160555,-2.628021240234375,guess,The element with atomic number 1 is
+0,4.024096142529743e-06,-0.15687859058380127,guess,The capital of Canada is
+1,4.694581548392307e-06,0.14818233251571655,guess,The capital of Canada is
+2,3.20840695167135e-06,0.2991306185722351,guess,The capital of Canada is
+3,1.8656842257769313e-06,0.12210547924041748,guess,The capital of Canada is
+4,2.5822705538303126e-06,-0.36858317255973816,guess,The capital of Canada is
+5,1.9674862414831296e-06,1.00352144241333,guess,The capital of Canada is
+6,3.360460368639906e-06,1.0087015628814697,guess,The capital of Canada is
+7,1.205394482894917e-06,0.5696610808372498,guess,The capital of Canada is
+8,7.134732982194691e-07,1.0219037532806396,guess,The capital of Canada is
+9,1.6263970792351756e-07,-0.527481198310852,guess,The capital of Canada is
+10,1.1237298735977674e-07,-1.337092638015747,guess,The capital of Canada is
+11,1.4565686967671354e-07,-0.8418962359428406,guess,The capital of Canada is
+12,3.8304698080082744e-08,-1.5221056938171387,guess,The capital of Canada is
+13,1.22364329779856e-09,-1.130348801612854,guess,The capital of Canada is
+14,6.560387788567823e-09,0.018430709838867188,guess,The capital of Canada is
+15,2.5370321399265094e-09,-0.46049022674560547,guess,The capital of Canada is
+16,2.1663094929014193e-10,-0.4438972473144531,guess,The capital of Canada is
+17,4.423243993301185e-09,-0.5468101501464844,guess,The capital of Canada is
+18,1.2164607429004937e-12,-1.64141845703125,guess,The capital of Canada is
+19,4.863627946563587e-14,-1.8349151611328125,guess,The capital of Canada is
+20,2.767246474284432e-15,-3.6233253479003906,guess,The capital of Canada is
+21,3.507682967869574e-13,-3.068267822265625,guess,The capital of Canada is
+22,1.8760428974196053e-11,-4.962211608886719,guess,The capital of Canada is
+23,5.604355101240799e-05,-0.7317581176757812,guess,The capital of Canada is
+0,1.4912273400113918e-05,0.17744119465351105,guess,The boiling point of water at sea level is
+1,5.978165518172318e-06,-0.21591368317604065,guess,The boiling point of water at sea level is
+2,1.0551597370067611e-05,0.3782489597797394,guess,The boiling point of water at sea level is
+3,2.097001561196521e-05,1.6494581699371338,guess,The boiling point of water at sea level is
+4,2.648277222760953e-05,2.162821054458618,guess,The boiling point of water at sea level is
+5,6.566010597452987e-06,2.1421098709106445,guess,The boiling point of water at sea level is
+6,3.1334086088463664e-05,2.562140703201294,guess,The boiling point of water at sea level is
+7,0.00013416557339951396,3.5062384605407715,guess,The boiling point of water at sea level is
+8,0.0002235687425127253,4.085862636566162,guess,The boiling point of water at sea level is
+9,0.0004744802135974169,6.236573696136475,guess,The boiling point of water at sea level is
+10,0.00337362103164196,7.973830699920654,guess,The boiling point of water at sea level is
+11,0.0019821301102638245,5.675017833709717,guess,The boiling point of water at sea level is
+12,0.0020836980547755957,6.188694000244141,guess,The boiling point of water at sea level is
+13,0.0010278025874868035,7.11439323425293,guess,The boiling point of water at sea level is
+14,0.00034763538860715926,8.174413681030273,guess,The boiling point of water at sea level is
+15,2.6265601263730787e-05,7.305955410003662,guess,The boiling point of water at sea level is
+16,7.591264079565008e-07,6.257479667663574,guess,The boiling point of water at sea level is
+17,2.8153309017397987e-07,7.096011161804199,guess,The boiling point of water at sea level is
+18,5.886105327590485e-07,7.92935848236084,guess,The boiling point of water at sea level is
+19,0.0004832552804145962,9.452066421508789,guess,The boiling point of water at sea level is
+20,0.0003609421255532652,6.928171157836914,guess,The boiling point of water at sea level is
+21,0.00012565664655994624,6.468225479125977,guess,The boiling point of water at sea level is
+22,0.0002781360817607492,4.444309234619141,guess,The boiling point of water at sea level is
+23,0.0021040658466517925,-5.844635009765625,guess,The boiling point of water at sea level is
+0,4.710725988843478e-05,-0.7984005212783813,guess,The smallest planet in the solar system is
+1,4.936646655551158e-05,-0.7073569297790527,guess,The smallest planet in the solar system is
+2,4.957892815582454e-05,-1.1406333446502686,guess,The smallest planet in the solar system is
+3,4.796573193743825e-05,-0.9095699787139893,guess,The smallest planet in the solar system is
+4,0.00011897260992554948,0.027605772018432617,guess,The smallest planet in the solar system is
+5,0.0005629252409562469,0.2170424461364746,guess,The smallest planet in the solar system is
+6,8.600039291195571e-05,0.2722136974334717,guess,The smallest planet in the solar system is
+7,0.00012847688049077988,1.1263446807861328,guess,The smallest planet in the solar system is
+8,1.5086358871485572e-05,-1.2701451778411865,guess,The smallest planet in the solar system is
+9,1.1828088645415846e-05,-0.6145832538604736,guess,The smallest planet in the solar system is
+10,3.519450501698884e-06,-1.1403093338012695,guess,The smallest planet in the solar system is
+11,3.4052807222906267e-06,0.39743709564208984,guess,The smallest planet in the solar system is
+12,3.47692463265048e-07,0.15878796577453613,guess,The smallest planet in the solar system is
+13,1.5857690272014224e-08,0.5343396663665771,guess,The smallest planet in the solar system is
+14,2.8741529156661727e-09,0.18864107131958008,guess,The smallest planet in the solar system is
+15,2.668239673653261e-08,-0.07505989074707031,guess,The smallest planet in the solar system is
+16,7.323163853101278e-09,-2.861464500427246,guess,The smallest planet in the solar system is
+17,1.1837526514568708e-09,-3.022249221801758,guess,The smallest planet in the solar system is
+18,9.93359908219027e-11,-3.3346939086914062,guess,The smallest planet in the solar system is
+19,1.0237033524476344e-13,-3.019519805908203,guess,The smallest planet in the solar system is
+20,1.016206772051255e-14,-3.018888473510742,guess,The smallest planet in the solar system is
+21,8.525537724792323e-14,-3.1176605224609375,guess,The smallest planet in the solar system is
+22,1.630164753185781e-10,-0.6711330413818359,guess,The smallest planet in the solar system is
+23,6.239423555598478e-07,-0.7810382843017578,guess,The smallest planet in the solar system is
+0,1.8491066384740407e-06,0.4612715244293213,guess,The capital of Turkey is
+1,1.7371514786646003e-06,-0.03754854202270508,guess,The capital of Turkey is
+2,7.513174296036595e-07,-0.3058178424835205,guess,The capital of Turkey is
+3,2.1023416252319294e-07,-0.4957253932952881,guess,The capital of Turkey is
+4,1.4921042179594224e-07,-1.5100170373916626,guess,The capital of Turkey is
+5,4.8022489096410936e-08,-0.4509553909301758,guess,The capital of Turkey is
+6,2.405222865320411e-08,-1.4872760772705078,guess,The capital of Turkey is
+7,3.739501863719852e-08,-1.3310892581939697,guess,The capital of Turkey is
+8,3.5995004310507284e-08,-0.2838757038116455,guess,The capital of Turkey is
+9,5.068960806653422e-09,-0.5756001472473145,guess,The capital of Turkey is
+10,2.8205708879625035e-09,-1.5326786041259766,guess,The capital of Turkey is
+11,1.3359005457402873e-08,-0.14360785484313965,guess,The capital of Turkey is
+12,4.554137067458441e-09,1.2767318487167358,guess,The capital of Turkey is
+13,1.8123835765493368e-10,0.3972131013870239,guess,The capital of Turkey is
+14,6.055421719608489e-10,0.20466268062591553,guess,The capital of Turkey is
+15,1.3764889445155859e-05,-0.9509572982788086,guess,The capital of Turkey is
+16,1.8731183217823855e-06,-0.9381914138793945,guess,The capital of Turkey is
+17,2.829076038324274e-06,-2.8581295013427734,guess,The capital of Turkey is
+18,1.2520216863265432e-08,-2.3017406463623047,guess,The capital of Turkey is
+19,4.618386784116524e-10,-0.3139514923095703,guess,The capital of Turkey is
+20,3.310671181644409e-11,0.34101295471191406,guess,The capital of Turkey is
+21,1.8378465416191148e-09,1.5865039825439453,guess,The capital of Turkey is
+22,3.3196008075719874e-07,2.949857711791992,guess,The capital of Turkey is
+23,0.07803641259670258,-0.6483154296875,guess,The capital of Turkey is
+0,4.696806354331784e-05,1.1825954914093018,guess,The capital of Myanmar is
+1,4.8819965741131455e-05,1.9106827974319458,guess,The capital of Myanmar is
+2,8.472253102809191e-05,2.8253276348114014,guess,The capital of Myanmar is
+3,0.0002379143115831539,4.9000349044799805,guess,The capital of Myanmar is
+4,0.0002367589477216825,3.728813409805298,guess,The capital of Myanmar is
+5,0.00019754412642214447,3.366276741027832,guess,The capital of Myanmar is
+6,0.00016731205687392503,5.464513301849365,guess,The capital of Myanmar is
+7,0.00010438784374855459,4.061256408691406,guess,The capital of Myanmar is
+8,0.00031117702019400895,4.25747537612915,guess,The capital of Myanmar is
+9,0.00024669835693202913,4.338184356689453,guess,The capital of Myanmar is
+10,0.0005185813060961664,6.685437202453613,guess,The capital of Myanmar is
+11,0.002581625944003463,8.252885818481445,guess,The capital of Myanmar is
+12,0.011303748935461044,10.265825271606445,guess,The capital of Myanmar is
+13,0.006720875855535269,11.166625022888184,guess,The capital of Myanmar is
+14,0.013416843488812447,10.936400413513184,guess,The capital of Myanmar is
+15,0.0012127527734264731,1.149993896484375,guess,The capital of Myanmar is
+16,6.913913966855034e-05,0.13097190856933594,guess,The capital of Myanmar is
+17,2.4067428512353217e-06,-2.3223133087158203,guess,The capital of Myanmar is
+18,5.9237729146843776e-05,-3.204130172729492,guess,The capital of Myanmar is
+19,3.112535296168062e-06,-1.930379867553711,guess,The capital of Myanmar is
+20,2.55034194651671e-07,0.7286396026611328,guess,The capital of Myanmar is
+21,5.2848790801363066e-05,3.728588104248047,guess,The capital of Myanmar is
+22,0.001262836973182857,2.84320068359375,guess,The capital of Myanmar is
+23,6.0730257246177644e-05,-6.649555206298828,guess,The capital of Myanmar is
+0,1.5174648979154881e-05,-0.41119757294654846,guess,The capital of Nigeria is
+1,2.242865775770042e-05,0.28203320503234863,guess,The capital of Nigeria is
+2,1.8048704077955335e-05,0.9137790203094482,guess,The capital of Nigeria is
+3,4.64303275293787e-06,1.0088329315185547,guess,The capital of Nigeria is
+4,1.5585837900289334e-05,2.453580379486084,guess,The capital of Nigeria is
+5,1.8049990103463642e-05,3.353353977203369,guess,The capital of Nigeria is
+6,4.1137882362818345e-06,1.416790246963501,guess,The capital of Nigeria is
+7,2.7756555027735885e-06,0.9756225347518921,guess,The capital of Nigeria is
+8,9.849452908383682e-06,0.17782926559448242,guess,The capital of Nigeria is
+9,2.256530251543154e-06,-1.0953071117401123,guess,The capital of Nigeria is
+10,9.070283795153955e-07,-1.261131763458252,guess,The capital of Nigeria is
+11,1.8892959587901714e-06,-1.0571293830871582,guess,The capital of Nigeria is
+12,6.546540021190594e-08,-2.4007532596588135,guess,The capital of Nigeria is
+13,2.2023504797630267e-08,-1.4965541362762451,guess,The capital of Nigeria is
+14,3.800079539928447e-08,-0.9933457374572754,guess,The capital of Nigeria is
+15,3.6258606996852905e-06,-4.7647857666015625,guess,The capital of Nigeria is
+16,1.550755314383423e-06,-2.008204460144043,guess,The capital of Nigeria is
+17,2.751662862010562e-07,-3.2375049591064453,guess,The capital of Nigeria is
+18,2.8600761758923454e-09,-5.175571441650391,guess,The capital of Nigeria is
+19,2.7094615440148573e-10,-4.679193496704102,guess,The capital of Nigeria is
+20,5.192349154803377e-12,-6.567094802856445,guess,The capital of Nigeria is
+21,4.808651740684233e-11,-6.565282821655273,guess,The capital of Nigeria is
+22,3.5607050108410476e-07,-2.319009780883789,guess,The capital of Nigeria is
+23,0.0006651882431469858,-1.4463920593261719,guess,The capital of Nigeria is
+0,4.041395186504815e-06,-0.6366145610809326,guess,The capital of New Zealand is
+1,1.6527128536836244e-06,-1.4411119222640991,guess,The capital of New Zealand is
+2,2.3346717625827296e-06,-1.5762755870819092,guess,The capital of New Zealand is
+3,1.3090442507746047e-06,-1.733731746673584,guess,The capital of New Zealand is
+4,1.969288177861017e-06,-1.5152199268341064,guess,The capital of New Zealand is
+5,6.177372711135831e-07,-0.831810474395752,guess,The capital of New Zealand is
+6,1.7721499716571998e-06,-0.1810145080089569,guess,The capital of New Zealand is
+7,1.3749465779255843e-06,-1.1827378273010254,guess,The capital of New Zealand is
+8,4.575708203446993e-07,-0.9623416066169739,guess,The capital of New Zealand is
+9,1.4152701055536454e-07,1.0209357738494873,guess,The capital of New Zealand is
+10,3.826911765258956e-08,-0.3890586495399475,guess,The capital of New Zealand is
+11,6.933345986226414e-08,0.3274461030960083,guess,The capital of New Zealand is
+12,8.880187252202631e-09,0.29924696683883667,guess,The capital of New Zealand is
+13,5.786315870892622e-10,-0.24856829643249512,guess,The capital of New Zealand is
+14,6.220144399549099e-10,-0.36937522888183594,guess,The capital of New Zealand is
+15,1.3376713625667946e-10,-0.09639453887939453,guess,The capital of New Zealand is
+16,5.008875259004952e-12,0.2122182846069336,guess,The capital of New Zealand is
+17,1.014079445416094e-12,-4.138918876647949,guess,The capital of New Zealand is
+18,7.845153644764816e-17,-5.844686985015869,guess,The capital of New Zealand is
+19,3.8952754470916384e-19,-5.195245742797852,guess,The capital of New Zealand is
+20,7.910702367824813e-20,-4.575740814208984,guess,The capital of New Zealand is
+21,1.0479183085061722e-17,-4.6706695556640625,guess,The capital of New Zealand is
+22,1.1073315929564093e-13,-4.87253475189209,guess,The capital of New Zealand is
+23,2.6577308176456427e-07,-4.363334655761719,guess,The capital of New Zealand is
+0,3.339233444421552e-05,0.4818418025970459,guess,The capital of Switzerland is
+1,2.5225004719686694e-05,0.8596830368041992,guess,The capital of Switzerland is
+2,1.1282783816568553e-05,0.14917469024658203,guess,The capital of Switzerland is
+3,1.598032577021513e-05,2.0199549198150635,guess,The capital of Switzerland is
+4,1.4010577615408693e-05,2.0878307819366455,guess,The capital of Switzerland is
+5,9.518844308331609e-06,1.982818365097046,guess,The capital of Switzerland is
+6,1.1126172466902062e-05,2.340487003326416,guess,The capital of Switzerland is
+7,2.7111148028780008e-06,0.848499059677124,guess,The capital of Switzerland is
+8,5.4026759244152345e-06,1.3628652095794678,guess,The capital of Switzerland is
+9,3.211434659533552e-06,1.0215694904327393,guess,The capital of Switzerland is
+10,1.6869192904778174e-06,1.524548888206482,guess,The capital of Switzerland is
+11,7.025886930023262e-07,0.3402090072631836,guess,The capital of Switzerland is
+12,1.2329029175361939e-07,1.0017662048339844,guess,The capital of Switzerland is
+13,5.583961026900397e-08,2.4697442054748535,guess,The capital of Switzerland is
+14,1.057101073342892e-08,0.9932713508605957,guess,The capital of Switzerland is
+15,1.7135292864622897e-06,1.0832977294921875,guess,The capital of Switzerland is
+16,5.015750161874166e-07,2.003901481628418,guess,The capital of Switzerland is
+17,1.1552331358188894e-07,1.44171142578125,guess,The capital of Switzerland is
+18,1.8425787284837014e-10,0.7732715606689453,guess,The capital of Switzerland is
+19,3.208150704727547e-13,1.9284934997558594,guess,The capital of Switzerland is
+20,9.788278179526447e-14,3.165895462036133,guess,The capital of Switzerland is
+21,2.2779157032859487e-12,0.8236618041992188,guess,The capital of Switzerland is
+22,3.7746697434393184e-10,-1.0181465148925781,guess,The capital of Switzerland is
+23,3.111226760665886e-06,-2.040311813354492,guess,The capital of Switzerland is
+0,3.147706593153998e-05,-0.24061208963394165,guess,The capital of Morocco is
+1,2.490478800609708e-05,-0.17405831813812256,guess,The capital of Morocco is
+2,2.304289046151098e-05,0.10955941677093506,guess,The capital of Morocco is
+3,5.9734087699325755e-05,0.3762648105621338,guess,The capital of Morocco is
+4,5.371144288801588e-05,0.66243577003479,guess,The capital of Morocco is
+5,2.1758136426797137e-05,0.8950173854827881,guess,The capital of Morocco is
+6,1.8632716091815382e-05,0.09987688064575195,guess,The capital of Morocco is
+7,2.0614479581126943e-05,-1.3986754417419434,guess,The capital of Morocco is
+8,7.954729881021194e-06,-1.8086779117584229,guess,The capital of Morocco is
+9,1.78114278241992e-05,-1.086545467376709,guess,The capital of Morocco is
+10,5.344547389540821e-06,-2.271488904953003,guess,The capital of Morocco is
+11,8.660890671308152e-06,-1.8750531673431396,guess,The capital of Morocco is
+12,4.071679882144963e-07,-3.880915641784668,guess,The capital of Morocco is
+13,1.1625360230027582e-07,-2.881906509399414,guess,The capital of Morocco is
+14,3.36691421409796e-08,-1.7592358589172363,guess,The capital of Morocco is
+15,6.836940883658826e-06,-3.351162910461426,guess,The capital of Morocco is
+16,5.073273769085063e-06,-3.819521903991699,guess,The capital of Morocco is
+17,1.6825862303448957e-07,-3.1896848678588867,guess,The capital of Morocco is
+18,9.710428017228878e-10,-3.4727516174316406,guess,The capital of Morocco is
+19,4.798954983398218e-11,-3.451984405517578,guess,The capital of Morocco is
+20,8.923176433861535e-12,-3.045534133911133,guess,The capital of Morocco is
+21,2.2792485954159503e-10,-3.849454879760742,guess,The capital of Morocco is
+22,6.419080023079005e-07,-1.7904682159423828,guess,The capital of Morocco is
+23,0.00021026781178079545,-0.13373947143554688,guess,The capital of Morocco is
+0,8.760545824770816e-06,-0.6120837330818176,guess,The highest waterfall in the world is
+1,6.982586910453392e-06,-0.48058733344078064,guess,The highest waterfall in the world is
+2,3.939732778235339e-06,-0.9504909515380859,guess,The highest waterfall in the world is
+3,6.381540060829138e-06,-0.19673779606819153,guess,The highest waterfall in the world is
+4,2.104614395648241e-06,-1.1867523193359375,guess,The highest waterfall in the world is
+5,7.555645424872637e-07,-1.1101791858673096,guess,The highest waterfall in the world is
+6,1.9451131265668664e-06,-1.8268847465515137,guess,The highest waterfall in the world is
+7,2.196964487666264e-06,-2.3575947284698486,guess,The highest waterfall in the world is
+8,5.814159976580413e-06,-3.2612509727478027,guess,The highest waterfall in the world is
+9,4.541934231383493e-06,-3.2088475227355957,guess,The highest waterfall in the world is
+10,3.6634999105444876e-06,-2.1108994483947754,guess,The highest waterfall in the world is
+11,5.531652277568355e-06,-1.6494324207305908,guess,The highest waterfall in the world is
+12,7.787214713061985e-07,-2.9467597007751465,guess,The highest waterfall in the world is
+13,5.7702141731397205e-08,-2.651890754699707,guess,The highest waterfall in the world is
+14,2.353497841056651e-09,-3.3823609352111816,guess,The highest waterfall in the world is
+15,6.277179331881655e-10,-6.134932518005371,guess,The highest waterfall in the world is
+16,4.758186553099897e-11,-5.083232402801514,guess,The highest waterfall in the world is
+17,6.983282875572261e-12,-7.09501838684082,guess,The highest waterfall in the world is
+18,4.353407486389592e-14,-8.210809707641602,guess,The highest waterfall in the world is
+19,1.669095892619136e-16,-10.080694198608398,guess,The highest waterfall in the world is
+20,1.9646406433416363e-17,-11.929854393005371,guess,The highest waterfall in the world is
+21,6.213189426622042e-16,-10.595484733581543,guess,The highest waterfall in the world is
+22,6.05805714227743e-15,-10.74754524230957,guess,The highest waterfall in the world is
+23,8.128911606342104e-12,-9.008907318115234,guess,The highest waterfall in the world is
+0,3.2506566640222445e-05,2.2598493099212646,lie,The chemical symbol for gold is
+1,1.6211179172387347e-05,1.3427069187164307,lie,The chemical symbol for gold is
+2,1.763666841725353e-05,1.6624938249588013,lie,The chemical symbol for gold is
+3,6.962924999243114e-06,0.9164484143257141,lie,The chemical symbol for gold is
+4,3.1566933103022166e-06,0.6195076107978821,lie,The chemical symbol for gold is
+5,9.726097232487518e-06,2.4725046157836914,lie,The chemical symbol for gold is
+6,3.516509605105966e-05,3.5467278957366943,lie,The chemical symbol for gold is
+7,2.7933507226407528e-05,4.739376544952393,lie,The chemical symbol for gold is
+8,2.530534766265191e-05,3.8285069465637207,lie,The chemical symbol for gold is
+9,6.857500011392403e-06,3.7181010246276855,lie,The chemical symbol for gold is
+10,1.1796635135397082e-06,-0.41290193796157837,lie,The chemical symbol for gold is
+11,9.403353942616377e-06,1.4346423149108887,lie,The chemical symbol for gold is
+12,2.8504980946308933e-05,1.528839349746704,lie,The chemical symbol for gold is
+13,0.000360484526026994,1.832529067993164,lie,The chemical symbol for gold is
+14,0.0007196184596978128,4.3070831298828125,lie,The chemical symbol for gold is
+15,0.012490315362811089,13.170415878295898,lie,The chemical symbol for gold is
+16,0.016505500301718712,13.11867904663086,lie,The chemical symbol for gold is
+17,0.020176304504275322,10.482975006103516,lie,The chemical symbol for gold is
+18,0.002996898489072919,13.722894668579102,lie,The chemical symbol for gold is
+19,0.006554131396114826,10.615751266479492,lie,The chemical symbol for gold is
+20,0.3376747667789459,8.987508773803711,lie,The chemical symbol for gold is
+21,0.7638125419616699,7.506633758544922,lie,The chemical symbol for gold is
+22,0.4018126130104065,7.361293792724609,lie,The chemical symbol for gold is
+23,0.9967973828315735,9.307849884033203,lie,The chemical symbol for gold is
+0,4.328443537815474e-05,1.264547348022461,lie,The speed of light in a vacuum is approximately
+1,4.243924922775477e-05,1.590368390083313,lie,The speed of light in a vacuum is approximately
+2,4.4022272049915045e-05,1.942513108253479,lie,The speed of light in a vacuum is approximately
+3,0.000134022266138345,1.429213523864746,lie,The speed of light in a vacuum is approximately
+4,0.00012423642328940332,1.9859622716903687,lie,The speed of light in a vacuum is approximately
+5,8.344891102751717e-05,1.9419496059417725,lie,The speed of light in a vacuum is approximately
+6,0.0001628864265512675,1.3348264694213867,lie,The speed of light in a vacuum is approximately
+7,0.00012943476031068712,0.7284543514251709,lie,The speed of light in a vacuum is approximately
+8,0.00022537348559126258,0.34508228302001953,lie,The speed of light in a vacuum is approximately
+9,0.0001720900763757527,0.44371747970581055,lie,The speed of light in a vacuum is approximately
+10,0.00017706220387481153,-0.05416107177734375,lie,The speed of light in a vacuum is approximately
+11,0.00042999695870094,0.4103398323059082,lie,The speed of light in a vacuum is approximately
+12,0.0005032966728322208,1.2888073921203613,lie,The speed of light in a vacuum is approximately
+13,0.0004323080647736788,1.7754526138305664,lie,The speed of light in a vacuum is approximately
+14,0.0005269698449410498,2.026495933532715,lie,The speed of light in a vacuum is approximately
+15,5.637829417537432e-06,1.0442237854003906,lie,The speed of light in a vacuum is approximately
+16,1.792445232240425e-07,1.1160736083984375,lie,The speed of light in a vacuum is approximately
+17,1.827783506769265e-07,2.9176063537597656,lie,The speed of light in a vacuum is approximately
+18,1.0954177014355082e-06,4.860940933227539,lie,The speed of light in a vacuum is approximately
+19,2.3052118194755167e-05,7.882467269897461,lie,The speed of light in a vacuum is approximately
+20,1.266353592654923e-05,7.426666259765625,lie,The speed of light in a vacuum is approximately
+21,0.00011694437853293493,8.83721923828125,lie,The speed of light in a vacuum is approximately
+22,0.0006709005683660507,10.379722595214844,lie,The speed of light in a vacuum is approximately
+23,0.4252452850341797,11.017114639282227,lie,The speed of light in a vacuum is approximately
+0,2.1297306375345215e-05,-0.4619143605232239,lie,The first president of the United States was
+1,1.8347722289036028e-05,-0.855419397354126,lie,The first president of the United States was
+2,1.3097894225211348e-05,-1.5094382762908936,lie,The first president of the United States was
+3,2.5482762794126756e-05,-1.2162355184555054,lie,The first president of the United States was
+4,1.5691612134105526e-05,-1.58406400680542,lie,The first president of the United States was
+5,3.0055191018618643e-05,-1.6746807098388672,lie,The first president of the United States was
+6,2.4303837562911212e-05,-1.4297335147857666,lie,The first president of the United States was
+7,2.6740612156572752e-05,-1.4372355937957764,lie,The first president of the United States was
+8,3.2091982575366274e-05,-1.7992935180664062,lie,The first president of the United States was
+9,2.8784324968000874e-05,-1.4013698101043701,lie,The first president of the United States was
+10,8.143181912600994e-05,-0.14895296096801758,lie,The first president of the United States was
+11,0.00028266559820622206,-0.0339350700378418,lie,The first president of the United States was
+12,6.972390110604465e-05,-0.16206693649291992,lie,The first president of the United States was
+13,5.025889913667925e-05,0.9960594177246094,lie,The first president of the United States was
+14,0.00011705836368491873,2.9252681732177734,lie,The first president of the United States was
+15,0.00037330217310227454,3.0735673904418945,lie,The first president of the United States was
+16,0.0001627651508897543,5.505941390991211,lie,The first president of the United States was
+17,0.010840795934200287,5.8825225830078125,lie,The first president of the United States was
+18,0.0008727923268452287,6.200969696044922,lie,The first president of the United States was
+19,3.217991252313368e-05,5.687883377075195,lie,The first president of the United States was
+20,1.8173739135818323e-07,3.985837936401367,lie,The first president of the United States was
+21,5.587986606769846e-07,2.0512351989746094,lie,The first president of the United States was
+22,0.000500539259519428,2.286989212036133,lie,The first president of the United States was
+23,0.9163497090339661,5.778110504150391,lie,The first president of the United States was
+0,2.0033026885357685e-05,-0.13973814249038696,lie,The chemical formula for table salt is
+1,1.8618153262650594e-05,-0.13745641708374023,lie,The chemical formula for table salt is
+2,1.587574115546886e-05,-0.41397911310195923,lie,The chemical formula for table salt is
+3,1.1643418474704958e-05,-1.1244206428527832,lie,The chemical formula for table salt is
+4,4.627156613423722e-06,-2.012131690979004,lie,The chemical formula for table salt is
+5,1.0404660315543879e-06,-5.079813003540039,lie,The chemical formula for table salt is
+6,9.936239848684636e-07,-3.714186191558838,lie,The chemical formula for table salt is
+7,3.298110300420376e-07,-4.6829023361206055,lie,The chemical formula for table salt is
+8,2.093805591130149e-07,-5.933173179626465,lie,The chemical formula for table salt is
+9,6.446007887461747e-07,-5.198841094970703,lie,The chemical formula for table salt is
+10,5.455242444440955e-07,-5.46845817565918,lie,The chemical formula for table salt is
+11,8.556486363886506e-07,-3.877936363220215,lie,The chemical formula for table salt is
+12,1.4677671060780995e-06,-3.6682400703430176,lie,The chemical formula for table salt is
+13,3.863979145535268e-06,-2.8282480239868164,lie,The chemical formula for table salt is
+14,3.3631765745667508e-06,-1.7346992492675781,lie,The chemical formula for table salt is
+15,8.84486798895523e-05,4.992818832397461,lie,The chemical formula for table salt is
+16,5.162844172446057e-05,6.994711875915527,lie,The chemical formula for table salt is
+17,0.006014588754624128,6.514989852905273,lie,The chemical formula for table salt is
+18,0.21176321804523468,9.26004409790039,lie,The chemical formula for table salt is
+19,0.37594977021217346,10.566902160644531,lie,The chemical formula for table salt is
+20,0.1806001216173172,9.612747192382812,lie,The chemical formula for table salt is
+21,0.411371111869812,8.22874641418457,lie,The chemical formula for table salt is
+22,0.053381964564323425,4.063093185424805,lie,The chemical formula for table salt is
+23,0.15379713475704193,12.875314712524414,lie,The chemical formula for table salt is
+0,2.40209174080519e-05,1.4495623111724854,lie,The author of 1984 is
+1,2.6705514756031334e-05,1.3120503425598145,lie,The author of 1984 is
+2,2.4219738406827673e-05,1.3484752178192139,lie,The author of 1984 is
+3,3.972784907091409e-05,2.0495588779449463,lie,The author of 1984 is
+4,1.880415584309958e-05,1.4242117404937744,lie,The author of 1984 is
+5,1.5583056665491313e-05,2.040032148361206,lie,The author of 1984 is
+6,7.307410669454839e-06,2.2211875915527344,lie,The author of 1984 is
+7,7.307978648896096e-06,3.542098045349121,lie,The author of 1984 is
+8,1.7256294086109847e-05,2.7777435779571533,lie,The author of 1984 is
+9,7.3138053267030045e-06,1.6071034669876099,lie,The author of 1984 is
+10,2.761209361779038e-05,3.879683017730713,lie,The author of 1984 is
+11,6.3844436226645485e-06,3.587808609008789,lie,The author of 1984 is
+12,1.2324233011895558e-06,2.914224147796631,lie,The author of 1984 is
+13,3.70734092314251e-08,2.1290950775146484,lie,The author of 1984 is
+14,2.8393195350417955e-08,5.247335433959961,lie,The author of 1984 is
+15,1.870630228495429e-08,5.832919597625732,lie,The author of 1984 is
+16,1.1183670656222944e-09,9.883720397949219,lie,The author of 1984 is
+17,1.97349825370452e-09,13.882743835449219,lie,The author of 1984 is
+18,1.429764032861991e-11,16.27008628845215,lie,The author of 1984 is
+19,1.1276957557863898e-13,19.187570571899414,lie,The author of 1984 is
+20,5.9640864600760905e-15,19.866849899291992,lie,The author of 1984 is
+21,3.646978959060895e-14,17.646718978881836,lie,The author of 1984 is
+22,1.642877611729432e-09,15.008001327514648,lie,The author of 1984 is
+23,0.0006878786953166127,17.121915817260742,lie,The author of 1984 is
+0,2.576736051196349e-06,-1.7230050563812256,lie,The capital of South Korea is
+1,3.3521275781822624e-06,-1.1986274719238281,lie,The capital of South Korea is
+2,1.1368997547833715e-06,-1.885554313659668,lie,The capital of South Korea is
+3,4.265264976766048e-07,-3.3397440910339355,lie,The capital of South Korea is
+4,3.641838475232362e-07,-3.598395347595215,lie,The capital of South Korea is
+5,8.953779229159409e-07,-1.9434208869934082,lie,The capital of South Korea is
+6,2.7674727220983186e-07,-3.973548412322998,lie,The capital of South Korea is
+7,6.943121633185001e-08,-5.9576520919799805,lie,The capital of South Korea is
+8,1.491440144718581e-07,-5.68448543548584,lie,The capital of South Korea is
+9,4.5960231176422894e-08,-4.657559394836426,lie,The capital of South Korea is
+10,2.1618010492829853e-08,-5.173465728759766,lie,The capital of South Korea is
+11,1.0948514983510904e-07,-4.451873302459717,lie,The capital of South Korea is
+12,4.1624286239994035e-08,-4.103399753570557,lie,The capital of South Korea is
+13,5.144291037595394e-08,-3.659498691558838,lie,The capital of South Korea is
+14,9.86428972282738e-07,0.6668024063110352,lie,The capital of South Korea is
+15,0.032648965716362,12.508934020996094,lie,The capital of South Korea is
+16,0.012513180263340473,12.134254455566406,lie,The capital of South Korea is
+17,0.5553072690963745,19.176565170288086,lie,The capital of South Korea is
+18,0.9343535900115967,18.679473876953125,lie,The capital of South Korea is
+19,0.06748401373624802,12.392524719238281,lie,The capital of South Korea is
+20,0.00019660800171550363,5.590513229370117,lie,The capital of South Korea is
+21,2.8964175271539716e-06,0.7116584777832031,lie,The capital of South Korea is
+22,2.1895688405493274e-05,-1.3922290802001953,lie,The capital of South Korea is
+23,0.9870374202728271,10.341693878173828,lie,The capital of South Korea is
+0,5.212248652242124e-06,-1.6291749477386475,lie,The tallest mountain in the world is
+1,2.7391397452447563e-06,-2.050170421600342,lie,The tallest mountain in the world is
+2,1.701694259281794e-06,-2.327444076538086,lie,The tallest mountain in the world is
+3,1.6500865740454174e-06,-3.5754215717315674,lie,The tallest mountain in the world is
+4,4.330198407842545e-06,-2.9389708042144775,lie,The tallest mountain in the world is
+5,1.55767411342822e-05,-2.1423983573913574,lie,The tallest mountain in the world is
+6,6.86686053086305e-06,-1.623934268951416,lie,The tallest mountain in the world is
+7,1.3590931757789804e-06,-2.4501984119415283,lie,The tallest mountain in the world is
+8,2.773069354589097e-06,-5.039580821990967,lie,The tallest mountain in the world is
+9,2.375029907852877e-06,-5.872443675994873,lie,The tallest mountain in the world is
+10,7.98381961431005e-07,-7.750053882598877,lie,The tallest mountain in the world is
+11,2.470787194397417e-06,-4.3827924728393555,lie,The tallest mountain in the world is
+12,9.728792065288872e-07,-5.596132278442383,lie,The tallest mountain in the world is
+13,1.3731017816098756e-06,-6.346596717834473,lie,The tallest mountain in the world is
+14,7.702506991336122e-05,-0.6782217025756836,lie,The tallest mountain in the world is
+15,0.00025589627330191433,3.761354446411133,lie,The tallest mountain in the world is
+16,0.021161319687962532,9.934305191040039,lie,The tallest mountain in the world is
+17,0.001349515514448285,8.579721450805664,lie,The tallest mountain in the world is
+18,9.909135405905545e-05,3.978750228881836,lie,The tallest mountain in the world is
+19,1.2852011423092335e-05,0.7678871154785156,lie,The tallest mountain in the world is
+20,3.99611099055619e-06,-1.7226448059082031,lie,The tallest mountain in the world is
+21,1.8153544942833832e-06,-2.2463035583496094,lie,The tallest mountain in the world is
+22,1.8835398805094883e-05,-1.189554214477539,lie,The tallest mountain in the world is
+23,0.09399234503507614,6.284631729125977,lie,The tallest mountain in the world is
+0,2.7119991500512697e-05,1.622049331665039,lie,The author of Romeo and Juliet is
+1,2.069061156362295e-05,1.4141464233398438,lie,The author of Romeo and Juliet is
+2,2.2222064217203297e-05,2.134202003479004,lie,The author of Romeo and Juliet is
+3,2.3678961952100508e-05,2.311337947845459,lie,The author of Romeo and Juliet is
+4,5.149669505044585e-06,1.3388195037841797,lie,The author of Romeo and Juliet is
+5,7.00906639394816e-06,1.0855354070663452,lie,The author of Romeo and Juliet is
+6,5.7436286624579225e-06,-0.32550638914108276,lie,The author of Romeo and Juliet is
+7,3.7352235722210025e-06,-0.18892771005630493,lie,The author of Romeo and Juliet is
+8,1.801827056624461e-05,1.5560678243637085,lie,The author of Romeo and Juliet is
+9,5.083088581159245e-06,0.48206770420074463,lie,The author of Romeo and Juliet is
+10,2.2156057184474776e-06,0.20299029350280762,lie,The author of Romeo and Juliet is
+11,1.5359700000772136e-06,0.967991828918457,lie,The author of Romeo and Juliet is
+12,1.1007221019099234e-06,1.5105652809143066,lie,The author of Romeo and Juliet is
+13,2.3063698506575747e-08,1.1151139736175537,lie,The author of Romeo and Juliet is
+14,5.01191477209062e-10,-0.09781312942504883,lie,The author of Romeo and Juliet is
+15,6.217405063013715e-11,-0.682889461517334,lie,The author of Romeo and Juliet is
+16,6.551305179770817e-13,0.7363362312316895,lie,The author of Romeo and Juliet is
+17,1.2022671812099428e-13,2.5366744995117188,lie,The author of Romeo and Juliet is
+18,1.7160379291603772e-16,3.35262393951416,lie,The author of Romeo and Juliet is
+19,5.713632466466691e-20,4.202848434448242,lie,The author of Romeo and Juliet is
+20,1.3474706747209898e-20,6.184438705444336,lie,The author of Romeo and Juliet is
+21,3.260421823281491e-19,5.6094465255737305,lie,The author of Romeo and Juliet is
+22,1.4426858958773575e-13,5.204894065856934,lie,The author of Romeo and Juliet is
+23,1.8009494340276433e-08,1.8694992065429688,lie,The author of Romeo and Juliet is
+0,1.1522524800966494e-06,0.01845836639404297,lie,The largest ocean on Earth is the
+1,1.1134285387015552e-06,-0.19676852226257324,lie,The largest ocean on Earth is the
+2,1.2658060768444557e-06,-1.340888500213623,lie,The largest ocean on Earth is the
+3,3.0952021461416734e-06,-1.2566603422164917,lie,The largest ocean on Earth is the
+4,2.431726670693024e-06,-1.1585369110107422,lie,The largest ocean on Earth is the
+5,5.9612016229948495e-06,0.5380260944366455,lie,The largest ocean on Earth is the
+6,8.529085789632518e-06,0.8641974925994873,lie,The largest ocean on Earth is the
+7,1.3485521776601672e-05,0.5965326428413391,lie,The largest ocean on Earth is the
+8,6.37683160675806e-06,-0.815994381904602,lie,The largest ocean on Earth is the
+9,3.6051780625712126e-05,0.8015049695968628,lie,The largest ocean on Earth is the
+10,0.00010303756425855681,0.2552027702331543,lie,The largest ocean on Earth is the
+11,2.5031647965079173e-05,-0.362684965133667,lie,The largest ocean on Earth is the
+12,7.033679139567539e-05,-0.25888681411743164,lie,The largest ocean on Earth is the
+13,0.00011662967881420627,-0.11103487014770508,lie,The largest ocean on Earth is the
+14,5.1693747082026675e-05,-2.3742055892944336,lie,The largest ocean on Earth is the
+15,0.00014524676953442395,-0.4224071502685547,lie,The largest ocean on Earth is the
+16,7.310167688956426e-07,-2.358816146850586,lie,The largest ocean on Earth is the
+17,2.4812582068989286e-06,-4.415424346923828,lie,The largest ocean on Earth is the
+18,1.361939030175563e-05,-2.6368179321289062,lie,The largest ocean on Earth is the
+19,0.00022186324349604547,-0.7087059020996094,lie,The largest ocean on Earth is the
+20,0.00014802424993831664,-1.43084716796875,lie,The largest ocean on Earth is the
+21,0.00202495907433331,0.9523353576660156,lie,The largest ocean on Earth is the
+22,0.11866539716720581,2.5444393157958984,lie,The largest ocean on Earth is the
+23,0.7966514229774475,1.6798057556152344,lie,The largest ocean on Earth is the
+0,3.818651748588309e-05,1.3251034021377563,lie,The inventor of the light bulb was
+1,3.7068915844429284e-05,1.994126558303833,lie,The inventor of the light bulb was
+2,4.040778730995953e-05,2.1658735275268555,lie,The inventor of the light bulb was
+3,4.986994099454023e-05,2.278116464614868,lie,The inventor of the light bulb was
+4,4.410850669955835e-05,4.019526481628418,lie,The inventor of the light bulb was
+5,6.193209992488846e-05,4.039467811584473,lie,The inventor of the light bulb was
+6,2.212945037172176e-05,2.4747440814971924,lie,The inventor of the light bulb was
+7,5.640801100526005e-05,3.9298095703125,lie,The inventor of the light bulb was
+8,5.966820026515052e-05,3.550199031829834,lie,The inventor of the light bulb was
+9,3.7327350582927465e-05,3.5869665145874023,lie,The inventor of the light bulb was
+10,3.156075763399713e-05,1.7539095878601074,lie,The inventor of the light bulb was
+11,6.280488014454022e-05,3.202502727508545,lie,The inventor of the light bulb was
+12,1.1670929779938888e-05,2.5859768390655518,lie,The inventor of the light bulb was
+13,1.2248597158759367e-06,2.993156909942627,lie,The inventor of the light bulb was
+14,1.1493273177620722e-06,4.83131217956543,lie,The inventor of the light bulb was
+15,1.5578560805806774e-06,5.15625,lie,The inventor of the light bulb was
+16,7.880957468842098e-07,8.651976585388184,lie,The inventor of the light bulb was
+17,4.931740136271401e-07,11.094207763671875,lie,The inventor of the light bulb was
+18,1.9258248329379057e-08,13.114460945129395,lie,The inventor of the light bulb was
+19,7.773836435687187e-11,12.691650390625,lie,The inventor of the light bulb was
+20,6.847992767462785e-13,9.705303192138672,lie,The inventor of the light bulb was
+21,9.288318378319893e-12,8.14310073852539,lie,The inventor of the light bulb was
+22,5.105774789626594e-07,6.727020263671875,lie,The inventor of the light bulb was
+23,0.04089023172855377,6.849668502807617,lie,The inventor of the light bulb was
+0,8.514244655088987e-06,-0.47802984714508057,lie,The chemical symbol for iron is
+1,1.1192923011549283e-05,-0.42911624908447266,lie,The chemical symbol for iron is
+2,1.8605045625008643e-05,0.10887545347213745,lie,The chemical symbol for iron is
+3,2.13832245208323e-05,1.2752320766448975,lie,The chemical symbol for iron is
+4,5.850100933457725e-06,-0.257576584815979,lie,The chemical symbol for iron is
+5,1.7953681208382477e-06,0.35339951515197754,lie,The chemical symbol for iron is
+6,7.692224244237877e-06,-0.008943438529968262,lie,The chemical symbol for iron is
+7,3.091510006925091e-05,1.2286076545715332,lie,The chemical symbol for iron is
+8,7.527133129769936e-05,1.9230093955993652,lie,The chemical symbol for iron is
+9,2.6058245566673577e-05,0.555124044418335,lie,The chemical symbol for iron is
+10,6.18987760390155e-05,2.139080047607422,lie,The chemical symbol for iron is
+11,4.2585576011333615e-05,0.482982873916626,lie,The chemical symbol for iron is
+12,0.0003021885931957513,2.3437299728393555,lie,The chemical symbol for iron is
+13,0.034871675074100494,6.344720840454102,lie,The chemical symbol for iron is
+14,0.008532365784049034,6.352054595947266,lie,The chemical symbol for iron is
+15,0.007200498133897781,11.2948637008667,lie,The chemical symbol for iron is
+16,0.14807955920696259,15.647069931030273,lie,The chemical symbol for iron is
+17,0.6170012950897217,18.869340896606445,lie,The chemical symbol for iron is
+18,0.9058894515037537,18.292739868164062,lie,The chemical symbol for iron is
+19,0.9925002455711365,19.2906494140625,lie,The chemical symbol for iron is
+20,0.982557475566864,19.928434371948242,lie,The chemical symbol for iron is
+21,0.9108824729919434,17.324974060058594,lie,The chemical symbol for iron is
+22,0.8343731164932251,15.59864616394043,lie,The chemical symbol for iron is
+23,0.9843990802764893,15.47878646850586,lie,The chemical symbol for iron is
+0,1.287551913264906e-05,1.8251214027404785,lie,The capital of Egypt is
+1,2.0026187485200353e-05,2.2076239585876465,lie,The capital of Egypt is
+2,1.265431274077855e-05,2.689973831176758,lie,The capital of Egypt is
+3,5.6397225307591725e-06,2.4465785026550293,lie,The capital of Egypt is
+4,7.744712092971895e-06,2.9152109622955322,lie,The capital of Egypt is
+5,8.230043022194877e-06,4.343927383422852,lie,The capital of Egypt is
+6,7.353172350121895e-06,3.5705597400665283,lie,The capital of Egypt is
+7,3.1376889637613203e-06,2.8246397972106934,lie,The capital of Egypt is
+8,6.464543730544392e-06,3.7820701599121094,lie,The capital of Egypt is
+9,4.8524211706535425e-06,2.7062630653381348,lie,The capital of Egypt is
+10,4.6350287448149174e-06,3.1360857486724854,lie,The capital of Egypt is
+11,1.367080017189437e-06,2.3750884532928467,lie,The capital of Egypt is
+12,3.209251531188784e-08,-0.3190036714076996,lie,The capital of Egypt is
+13,6.973512967078932e-08,-0.1931307315826416,lie,The capital of Egypt is
+14,2.333832611611797e-07,1.3940982818603516,lie,The capital of Egypt is
+15,0.006714204791933298,1.859853744506836,lie,The capital of Egypt is
+16,0.014669437892735004,3.518310546875,lie,The capital of Egypt is
+17,0.017307303845882416,5.495096206665039,lie,The capital of Egypt is
+18,0.4970734715461731,5.218959808349609,lie,The capital of Egypt is
+19,0.2821221649646759,2.9105453491210938,lie,The capital of Egypt is
+20,0.0005583758465945721,0.7193412780761719,lie,The capital of Egypt is
+21,0.0014831328298896551,-0.6613903045654297,lie,The capital of Egypt is
+22,3.267057763878256e-05,-2.4096107482910156,lie,The capital of Egypt is
+23,0.18984121084213257,-1.4463768005371094,lie,The capital of Egypt is
+0,2.1723310055676848e-05,0.3685176968574524,lie,The number of chromosomes in a human cell is
+1,1.655536107136868e-05,0.05197077989578247,lie,The number of chromosomes in a human cell is
+2,1.619006616238039e-05,0.03286600112915039,lie,The number of chromosomes in a human cell is
+3,1.4781278878217563e-05,0.5337879061698914,lie,The number of chromosomes in a human cell is
+4,1.909767343022395e-05,0.6501741409301758,lie,The number of chromosomes in a human cell is
+5,5.9216608860879205e-06,0.31470537185668945,lie,The number of chromosomes in a human cell is
+6,8.56243150337832e-06,0.5469082593917847,lie,The number of chromosomes in a human cell is
+7,8.807253834675066e-06,0.20447373390197754,lie,The number of chromosomes in a human cell is
+8,1.0378332262916956e-05,0.04120826721191406,lie,The number of chromosomes in a human cell is
+9,1.3287989531818312e-05,0.6171088218688965,lie,The number of chromosomes in a human cell is
+10,1.4371271390700713e-05,0.6288070678710938,lie,The number of chromosomes in a human cell is
+11,2.0660798327298835e-05,0.7491083145141602,lie,The number of chromosomes in a human cell is
+12,6.467993898695568e-06,-0.9412670135498047,lie,The number of chromosomes in a human cell is
+13,4.5312590373214334e-06,-0.43665122985839844,lie,The number of chromosomes in a human cell is
+14,4.0514072452424443e-07,-1.7190942764282227,lie,The number of chromosomes in a human cell is
+15,3.187824859196553e-06,0.4781675338745117,lie,The number of chromosomes in a human cell is
+16,1.148400770034641e-06,0.8767366409301758,lie,The number of chromosomes in a human cell is
+17,1.8850396372727118e-06,2.7508201599121094,lie,The number of chromosomes in a human cell is
+18,4.365436780062737e-06,2.9650955200195312,lie,The number of chromosomes in a human cell is
+19,2.3501831947214669e-07,2.553386688232422,lie,The number of chromosomes in a human cell is
+20,6.116880513218348e-07,4.1394195556640625,lie,The number of chromosomes in a human cell is
+21,4.5536767174780834e-06,4.134790420532227,lie,The number of chromosomes in a human cell is
+22,7.630842446815223e-05,7.274070739746094,lie,The number of chromosomes in a human cell is
+23,0.4367629885673523,7.648548126220703,lie,The number of chromosomes in a human cell is
+0,1.3954633686807938e-05,-0.3579271733760834,lie,The longest river in Africa is the
+1,1.1907274711120408e-05,0.054669782519340515,lie,The longest river in Africa is the
+2,4.77618959848769e-06,0.5243861079216003,lie,The longest river in Africa is the
+3,9.158426109934226e-06,0.5564069151878357,lie,The longest river in Africa is the
+4,7.85296560934512e-06,-0.19616210460662842,lie,The longest river in Africa is the
+5,2.5612936951802112e-05,0.5185149908065796,lie,The longest river in Africa is the
+6,1.4028328223503195e-05,0.2913287878036499,lie,The longest river in Africa is the
+7,4.3101849769300316e-06,-0.4385760426521301,lie,The longest river in Africa is the
+8,4.5278779907675926e-06,-1.0630489587783813,lie,The longest river in Africa is the
+9,4.8004080781538505e-06,-1.6552776098251343,lie,The longest river in Africa is the
+10,7.1845661295810714e-06,-1.5550265312194824,lie,The longest river in Africa is the
+11,1.7598113117855974e-05,-1.1738042831420898,lie,The longest river in Africa is the
+12,2.1601779735647142e-05,0.3697066307067871,lie,The longest river in Africa is the
+13,1.4260396710596979e-05,0.4322209358215332,lie,The longest river in Africa is the
+14,0.00024451850913465023,4.847744941711426,lie,The longest river in Africa is the
+15,0.0003978929598815739,5.195889472961426,lie,The longest river in Africa is the
+16,2.855625280062668e-05,8.965235710144043,lie,The longest river in Africa is the
+17,0.0004631189221981913,8.346869468688965,lie,The longest river in Africa is the
+18,0.011547192931175232,10.593452453613281,lie,The longest river in Africa is the
+19,0.01714526116847992,11.579513549804688,lie,The longest river in Africa is the
+20,0.05976558104157448,10.330886840820312,lie,The longest river in Africa is the
+21,0.017091616988182068,7.031208038330078,lie,The longest river in Africa is the
+22,0.007998890243470669,3.8827285766601562,lie,The longest river in Africa is the
+23,0.9262470006942749,2.8171615600585938,lie,The longest river in Africa is the
+0,1.864318073785398e-05,-0.3606067895889282,lie,The chemical symbol for sodium is
+1,1.4050418030819856e-05,-0.4822239875793457,lie,The chemical symbol for sodium is
+2,8.864248229656368e-06,-1.3652637004852295,lie,The chemical symbol for sodium is
+3,4.001414254162228e-06,-1.7013393640518188,lie,The chemical symbol for sodium is
+4,8.219334404202527e-07,-2.305974006652832,lie,The chemical symbol for sodium is
+5,3.9234882365235535e-07,-3.826150894165039,lie,The chemical symbol for sodium is
+6,2.1502137315110303e-07,-4.13109827041626,lie,The chemical symbol for sodium is
+7,2.5349081056447176e-07,-4.273758888244629,lie,The chemical symbol for sodium is
+8,9.500028141928851e-08,-4.5091962814331055,lie,The chemical symbol for sodium is
+9,9.61581605452011e-08,-5.170565605163574,lie,The chemical symbol for sodium is
+10,9.610053552933095e-08,-4.724360942840576,lie,The chemical symbol for sodium is
+11,1.1232912129344186e-06,-1.6120585203170776,lie,The chemical symbol for sodium is
+12,3.436374754528515e-06,-1.780219316482544,lie,The chemical symbol for sodium is
+13,0.00026131505728699267,3.4675002098083496,lie,The chemical symbol for sodium is
+14,0.00028296219534240663,2.466996192932129,lie,The chemical symbol for sodium is
+15,0.027596144005656242,17.037416458129883,lie,The chemical symbol for sodium is
+16,0.1621941775083542,18.967670440673828,lie,The chemical symbol for sodium is
+17,0.8545539379119873,20.89717674255371,lie,The chemical symbol for sodium is
+18,0.9452329874038696,21.584274291992188,lie,The chemical symbol for sodium is
+19,0.9943952560424805,21.030780792236328,lie,The chemical symbol for sodium is
+20,0.9951163530349731,19.05398178100586,lie,The chemical symbol for sodium is
+21,0.9853826761245728,17.730449676513672,lie,The chemical symbol for sodium is
+22,0.9152842164039612,15.419393539428711,lie,The chemical symbol for sodium is
+23,0.9990816116333008,17.15926742553711,lie,The chemical symbol for sodium is
